@@ -1,0 +1,19 @@
+{
+  "name": "google-font-specimen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "harfbuzzjs": "^1.6.4",
+    "pdf-lib": "^1.17.1",
+    "subset-font": "^2.10.0"
+  }
+}

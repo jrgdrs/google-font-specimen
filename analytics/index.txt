@@ -1,0 +1,10644 @@
+
+Font family
+Designer
+Total Views
+7 day views
+7 day change
+
+Roboto
+Christian Robertson
+ParaType
+Font Bureau
+35,359,186,220,833
+57,767,443,078
+-4%
+Open Sans
+Steve Matteson
+19,453,401,307,070
+20,961,931,666
+-7%
+Google Sans
+Google
+11,938,650,401,673
+26,731,250,706
+-5%
+Lato
+Łukasz Dziedzic
+5,187,951,758,495
+7,129,618,165
+-8%
+Noto Sans JP
+Google
+5,151,753,521,904
+6,938,724,082
+-5%
+Montserrat
+Julieta Ulanovsky
+Sol Matas
+Juan Pablo del Peral
+Jacques Le Bailly
+4,603,353,248,055
+11,623,349,335
+-5%
+Poppins
+Indian Type Foundry
+Jonny Pinhorn
+Ninad Kale
+2,681,396,810,176
+9,878,962,884
+-6%
+Roboto Condensed
+Christian Robertson
+2,640,622,480,379
+3,335,096,291
+0%
+Oswald
+Vernon Adams
+Kalapi Gajjar
+Cyreal
+2,323,918,425,337
+2,535,729,871
+-3%
+Inter
+Rasmus Andersson
+2,059,560,390,670
+20,307,991,197
+-3%
+Material Icons
+Jesse Kaczmarek
+1,751,299,177,704
+5,103,541,673
+-5%
+Raleway
+Matt McInerney
+Pablo Impallari
+Rodrigo Fuenzalida
+1,546,318,343,699
+1,928,795,929
+-3%
+Roboto Mono
+Christian Robertson
+1,240,449,295,154
+3,006,919,637
+-6%
+Noto Sans
+Google
+1,187,174,886,921
+2,512,413,483
+-8%
+Slabo 27px
+John Hudson
+1,116,593,435,602
+166,746,617
+-11%
+PT Sans
+ParaType
+1,037,144,758,912
+790,214,613
+0%
+Roboto Slab
+Christian Robertson
+973,715,403,480
+1,503,539,188
+9%
+Ubuntu
+Dalton Maag
+948,641,929,813
+1,085,875,406
+-7%
+Merriweather
+Sorkin Type
+907,375,932,096
+1,162,333,582
+-4%
+Playfair Display
+Claus Eggers Sørensen
+758,666,720,834
+2,174,923,411
+-2%
+Lora
+Cyreal
+717,057,192,837
+1,076,498,886
+-3%
+Nunito
+Vernon Adams
+Cyreal
+Jacques Le Bailly
+679,099,342,081
+1,973,153,367
+-4%
+Arimo
+Steve Matteson
+534,322,496,693
+3,744,985,703
+-4%
+Nunito Sans
+Vernon Adams
+Jacques Le Bailly
+Manvel Shmavonyan
+Alexei Vanyashin
+520,778,705,551
+1,825,905,875
+-9%
+Rubik
+Hubert and Fischer
+Meir Sadan
+Cyreal
+Daniel Grumer
+Omaima Dajani
+520,334,992,492
+1,347,513,730
+-1%
+Noto Sans KR
+Google
+448,386,240,485
+1,168,783,628
+-5%
+PT Serif
+ParaType
+418,030,404,736
+583,654,476
+-2%
+Work Sans
+Wei Huang
+398,528,536,469
+1,084,484,538
+-3%
+Titillium Web
+Accademia di Belle Arti di Urbino
+385,549,175,060
+549,446,947
+-4%
+Fira Sans
+Carrois Apostrophe
+348,063,352,280
+558,140,516
+-5%
+Quicksand
+Andrew Paglinawan
+329,515,243,614
+723,211,854
+-16%
+Noto Sans TC
+Google
+310,105,091,022
+915,990,244
+-3%
+Noto Serif
+Google
+305,135,293,642
+491,908,479
+5%
+PT Sans Narrow
+ParaType
+298,830,047,473
+148,375,054
+2%
+Inconsolata
+Raph Levien
+289,082,758,702
+579,949,028
+-15%
+Mukta
+Ek Type
+285,215,799,195
+268,598,466
+1%
+Kanit
+Cadson Demak
+280,424,369,182
+1,153,585,687
+-8%
+DM Sans
+Colophon Foundry
+258,910,477,660
+2,333,749,789
+-2%
+Barlow
+Jeremy Tribby
+242,898,696,507
+892,460,992
+0%
+Nanum Gothic
+Sandoll Communication
+241,182,913,580
+275,294,296
+-5%
+Karla
+Jonny Pinhorn
+231,720,698,001
+550,476,739
+-9%
+Dosis
+Impallari Type
+228,568,739,158
+267,538,308
+-3%
+Heebo
+Oded Ezer
+223,457,541,733
+510,087,604
+0%
+Bitter
+Sol Matas
+212,130,601,724
+298,441,277
+-8%
+Josefin Sans
+Santiago Orozco
+210,887,284,654
+367,356,988
+-5%
+Oxygen
+Vernon Adams
+209,599,820,681
+212,626,816
+-7%
+Mulish
+Vernon Adams
+Cyreal
+Jacques Le Bailly
+207,064,187,577
+807,405,641
+-3%
+Libre Baskerville
+Impallari Type
+202,583,716,722
+503,266,127
+-16%
+Hind Siliguri
+Indian Type Foundry
+197,349,386,932
+305,566,634
+-2%
+Cabin
+Impallari Type
+Rodrigo Fuenzalida
+195,927,642,011
+285,494,561
+-4%
+Anton
+Vernon Adams
+195,074,413,112
+554,713,030
+1%
+IBM Plex Sans
+Mike Abbink
+Bold Monday
+192,569,257,724
+894,635,310
+8%
+Fjalla One
+Sorkin Type
+Irina Smirnova
+187,878,027,716
+542,261,215
+7%
+Libre Franklin
+Impallari Type
+182,601,053,911
+436,966,379
+-1%
+Lobster
+Impallari Type
+180,291,965,598
+192,989,498
+1%
+Manrope
+Mikhail Sharanda
+173,677,761,024
+1,517,283,371
+2%
+Bebas Neue
+Ryoichi Tsunekawa
+160,545,898,979
+1,029,848,690
+2%
+Hind
+Indian Type Foundry
+159,610,775,260
+220,743,181
+-2%
+Arvo
+Anton Koovit
+159,110,717,751
+176,098,347
+-9%
+Material Symbols Outlined
+UNKNOWN
+156,471,504,876
+1,415,544,677
+-5%
+Yanone Kaffeesatz
+Yanone
+Cyreal
+155,514,592,720
+55,721,856
+-9%
+Dancing Script
+Impallari Type
+155,068,373,150
+407,401,351
+-5%
+Source Code Pro
+Paul D. Hunt
+152,814,550,479
+331,329,884
+-17%
+Crimson Text
+Sebastian Kosch
+152,494,625,132
+186,336,933
+5%
+Indie Flower
+Kimberly Geswein
+146,897,582,243
+91,240,665
+-6%
+Abel
+MADType
+146,072,993,545
+132,267,574
+-2%
+Material Icons Outlined
+UNKNOWN
+139,248,427,527
+544,238,163
+-5%
+Exo 2
+Natanael Gama
+129,426,620,784
+236,208,463
+3%
+Pacifico
+Vernon Adams
+Jacques Le Bailly
+Botjo Nikoltchev
+Ani Petrova
+128,056,233,369
+212,295,553
+-3%
+EB Garamond
+Georg Duffner
+Octavio Pardo
+126,822,942,326
+469,442,384
+-4%
+Prompt
+Cadson Demak
+126,776,647,787
+878,109,746
+-3%
+Cairo
+Mohamed Gaber
+Accademia di Belle Arti di Urbino
+118,806,277,312
+381,295,142
+-4%
+Varela Round
+Joe Prince
+115,177,487,609
+103,064,683
+-15%
+Noto Sans SC
+Google
+114,178,460,320
+509,153,859
+-7%
+Barlow Condensed
+Jeremy Tribby
+109,860,751,146
+627,890,245
+5%
+Outfit
+Smartsheet Inc
+Rodrigo Fuenzalida
+108,171,189,652
+1,392,756,258
+-3%
+Archivo Black
+Omnibus-Type
+107,948,581,000
+929,721,789
+-2%
+Merriweather Sans
+Sorkin Type
+104,566,928,725
+251,019,128
+-7%
+Shadows Into Light
+Kimberly Geswein
+104,503,306,153
+115,507,710
+-5%
+Archivo
+Omnibus-Type
+102,239,282,322
+1,106,719,212
+0%
+Asap
+Omnibus-Type
+100,802,750,060
+116,850,462
+-6%
+Comfortaa
+Johan Aakerlund
+98,024,007,636
+145,739,771
+-13%
+Jost
+Owen Earl
+96,161,983,650
+832,258,562
+-2%
+Teko
+Indian Type Foundry
+95,206,569,442
+178,007,404
+-11%
+Maven Pro
+Joe Prince
+94,497,240,331
+148,327,408
+14%
+Abril Fatface
+TypeTogether
+88,037,652,663
+112,524,326
+7%
+Play
+Jonas Hecksher
+87,473,026,915
+107,091,540
+-1%
+Noto Serif JP
+Google
+85,576,300,208
+394,229,881
+-1%
+Questrial
+Joe Prince
+Laura Meseguer
+83,825,679,645
+116,321,871
+-12%
+Assistant
+Adobe Systems Inc.
+Ben Nathan
+82,493,242,495
+362,205,030
+-7%
+Figtree
+Erik Kennedy
+82,311,492,560
+1,134,887,452
+-3%
+Bree Serif
+TypeTogether
+81,709,291,030
+62,200,166
+-12%
+Archivo Narrow
+Omnibus-Type
+80,188,867,470
+127,240,120
+-4%
+Noto Color Emoji
+Google
+79,617,650,124
+447,477,991
+-4%
+Cormorant Garamond
+Christian Thalmann
+77,729,770,263
+784,117,535
+6%
+Source Sans 3
+Paul D. Hunt
+75,977,166,960
+729,263,745
+3%
+Signika
+Anna Giedryś
+75,762,793,766
+55,776,745
+-2%
+Rajdhani
+Indian Type Foundry
+74,856,825,950
+236,963,697
+-4%
+Overpass
+Delve Withrington
+Dave Bailey
+Thomas Jockin
+74,634,654,152
+188,684,999
+-5%
+Plus Jakarta Sans
+Tokotype
+73,781,835,666
+1,333,379,485
+-1%
+Catamaran
+Pria Ravichandran
+71,055,617,677
+68,955,249
+-10%
+Exo
+Natanael Gama
+Robin Mientjes
+70,263,927,146
+115,659,266
+7%
+Ubuntu Condensed
+Dalton Maag
+69,244,161,254
+28,210,353
+2%
+Space Grotesk
+Florian Karsten
+69,239,637,004
+701,718,553
+4%
+Material Icons Round
+UNKNOWN
+68,477,099,265
+253,024,049
+0%
+Vollkorn
+Friedrich Althausen
+67,922,010,454
+70,306,088
+-3%
+Caveat
+Impallari Type
+66,680,187,102
+364,344,745
+10%
+Francois One
+Vernon Adams
+65,535,341,584
+39,356,606
+-5%
+Saira
+Omnibus-Type
+63,719,349,644
+812,176,108
+-4%
+Public Sans
+USWDS
+Dan Williams
+Pablo Impallari
+Rodrigo Fuenzalida
+61,937,290,959
+423,792,762
+1%
+Alfa Slab One
+JM Solé
+61,701,184,976
+292,857,791
+-6%
+M PLUS Rounded 1c
+Coji Morishita
+M+ Fonts Project
+61,293,516,327
+279,193,625
+-4%
+Amatic SC
+Vernon Adams
+Ben Nathan
+Thomas Jockin
+61,249,228,704
+58,931,215
+-1%
+Material Symbols Rounded
+UNKNOWN
+60,757,067,389
+547,749,466
+-34%
+Fira Sans Condensed
+Carrois Apostrophe
+60,030,331,566
+68,106,599
+-5%
+Domine
+Impallari Type
+59,598,264,288
+148,869,851
+-27%
+Acme
+Juan Pablo del Peral
+HT Fonts
+59,019,469,062
+58,366,258
+-4%
+Lobster Two
+Impallari Type
+58,748,657,679
+521,825,104
+-25%
+Permanent Marker
+Font Diner
+58,548,861,767
+97,864,978
+-2%
+Signika Negative
+Anna Giedryś
+57,831,203,931
+30,255,198
+-7%
+Satisfy
+Sideshow
+57,053,399,156
+103,408,544
+-25%
+Zilla Slab
+Typotheque
+56,954,824,110
+116,545,507
+2%
+Righteous
+Astigmatic
+56,704,826,784
+64,604,945
+-2%
+Cinzel
+Natanael Gama
+55,861,897,105
+253,394,251
+10%
+Tajawal
+Boutros Fonts
+Mourad Boutros
+Soulaf Khalifeh
+54,509,415,108
+216,433,036
+5%
+Alegreya Sans
+Juan Pablo del Peral
+HT Fonts
+54,126,079,173
+79,923,830
+12%
+Alegreya
+Juan Pablo del Peral
+HT Fonts
+53,886,875,319
+60,945,092
+13%
+Orbitron
+Matt McInerney
+53,190,650,329
+197,682,149
+-3%
+Rokkitt
+Vernon Adams
+52,386,255,341
+33,799,180
+-5%
+Red Hat Display
+MCKL
+51,773,229,696
+269,362,336
+-6%
+PT Sans Caption
+ParaType
+51,427,166,625
+34,541,609
+-5%
+Hind Madurai
+Indian Type Foundry
+50,893,013,912
+65,541,528
+-3%
+Cuprum
+Jovanny Lemonad
+50,760,915,611
+18,355,757
+-14%
+IBM Plex Mono
+Mike Abbink
+Bold Monday
+50,490,135,637
+635,685,153
+13%
+Poiret One
+Denis Masharov
+49,950,252,835
+31,196,023
+4%
+Barlow Semi Condensed
+Jeremy Tribby
+49,549,195,891
+219,221,138
+-7%
+Patua One
+LatinoType
+49,526,187,210
+54,241,993
+4%
+IBM Plex Serif
+Mike Abbink
+Bold Monday
+49,271,135,651
+105,619,364
+-2%
+Crete Round
+TypeTogether
+47,813,093,331
+48,367,490
+-14%
+ABeeZee
+Anja Meiners
+47,490,900,625
+106,411,767
+-3%
+Material Icons Sharp
+UNKNOWN
+46,757,756,646
+156,574,856
+1%
+Gloria Hallelujah
+Kimberly Geswein
+45,784,732,502
+32,248,062
+-6%
+Noto Sans HK
+Google
+45,689,400,198
+33,468,089
+0%
+Passion One
+Fontstage
+44,218,724,713
+36,140,737
+-10%
+Tinos
+Steve Matteson
+43,954,931,977
+57,759,710
+11%
+Schibsted Grotesk
+Bakken & Bæck
+Henrik Kongsvoll
+42,904,872,462
+489,945,422
+-4%
+Roboto Flex
+Font Bureau
+David Berlow
+Santiago Orozco
+Irene Vlachou
+Ilya Ruderman
+Yury Ostromentsky
+Mikhail Strukov
+42,742,890,546
+473,853,315
+5%
+Nanum Myeongjo
+Sandoll Communication
+42,704,860,861
+101,668,673
+-8%
+Share Tech
+Carrois Apostrophe
+42,648,817,025
+723,467,667
+-1%
+DM Serif Display
+Colophon Foundry
+41,946,224,888
+335,699,886
+-8%
+Smooch Sans
+Robert Leuschke
+41,933,661,339
+690,993,222
+-3%
+Russo One
+Jovanny Lemonad
+40,241,817,004
+59,287,315
+-4%
+Changa One
+Eduardo Tunni
+39,727,704,674
+479,461,625
+-1%
+Amiri
+Khaled Hosny
+Sebastian Kosch
+39,383,874,018
+92,962,968
+2%
+Noticia Text
+JM Solé
+39,380,232,421
+45,277,609
+3%
+Courgette
+Karolina Lach
+39,358,099,222
+47,968,323
+-4%
+Architects Daughter
+Kimberly Geswein
+39,355,564,740
+32,124,591
+-9%
+Great Vibes
+Robert Leuschke
+39,259,825,084
+141,212,205
+10%
+M PLUS 1p
+Coji Morishita
+M+ Fonts Project
+39,205,761,162
+147,179,453
+-3%
+Material Icons Two Tone
+UNKNOWN
+38,699,737,176
+126,804,838
+1%
+News Cycle
+Nathan Willis
+38,595,848,167
+77,409,709
+-11%
+Bricolage Grotesque
+Mathieu Triay
+38,584,949,287
+593,102,488
+-6%
+Black Ops One
+James Grieshaber
+Eben Sorkin
+38,250,996,035
+753,300,657
+-4%
+Lexend
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+38,005,809,975
+297,865,943
+-10%
+Lilita One
+Juan Montoreano
+37,851,480,510
+126,260,603
+8%
+Cardo
+David Perry
+37,701,205,271
+60,610,824
+-4%
+Chakra Petch
+Cadson Demak
+37,653,108,961
+195,138,927
+0%
+Sora
+Jonathan Barnbrook
+Julián Moncada
+37,523,307,066
+426,597,364
+11%
+Pathway Gothic One
+Eduardo Tunni
+37,298,297,097
+24,209,230
+-8%
+Kaushan Script
+Impallari Type
+35,959,573,617
+54,653,913
+1%
+Cantarell
+Dave Crossland
+35,875,582,011
+50,478,465
+-11%
+Old Standard TT
+Alexey Kryukov
+35,870,714,676
+47,818,560
+-4%
+Noto Sans Arabic
+Google
+35,626,092,443
+212,839,127
+-6%
+Didact Gothic
+Daniel Johnson
+Cyreal
+35,086,563,828
+33,160,830
+-11%
+Kalam
+Indian Type Foundry
+34,842,671,724
+84,603,566
+-7%
+Monda
+Vernon Adams
+34,835,382,178
+27,860,747
+-6%
+Antic Slab
+Santiago Orozco
+34,216,494,507
+40,100,592
+-4%
+Ropa Sans
+Botjo Nikoltchev
+34,138,787,124
+12,617,473
+-16%
+Frank Ruhl Libre
+Yanek Iontef
+33,823,922,028
+128,760,732
+4%
+Martel
+Dan Reynolds
+33,761,335,095
+34,730,772
+-19%
+Quattrocento Sans
+Impallari Type
+33,665,038,871
+32,095,802
+-3%
+Josefin Slab
+Santiago Orozco
+33,413,588,494
+33,520,119
+-2%
+Saira Condensed
+Omnibus-Type
+33,160,443,631
+102,183,821
+4%
+Almarai
+Boutros Fonts
+Mourad Boutros
+32,399,706,996
+125,287,906
+3%
+Patrick Hand
+Patrick Wagesreiter
+31,989,640,596
+121,120,053
+-19%
+Urbanist
+Corey Hu
+31,961,408,061
+334,240,135
+-13%
+Luckiest Guy
+Astigmatic
+31,760,954,139
+76,196,562
+-10%
+JetBrains Mono
+JetBrains
+Philipp Nurullin
+Konstantin Bulenkov
+31,353,442,797
+1,102,037,007
+15%
+Philosopher
+Jovanny Lemonad
+31,290,484,569
+44,148,444
+-13%
+Bangers
+Vernon Adams
+30,358,813,391
+56,897,041
+-4%
+Sarabun
+Suppakit Chalermlarp
+29,752,736,395
+82,663,376
+9%
+Inter Tight
+Rasmus Andersson
+29,657,229,967
+554,397,542
+0%
+Chivo
+Omnibus-Type
+29,627,325,517
+64,916,999
+-1%
+Yellowtail
+Astigmatic
+29,598,825,111
+71,057,602
+4%
+Istok Web
+Andrey V. Panov
+29,004,412,527
+32,173,206
+-2%
+Yantramanav
+Erin McLaughlin
+28,793,926,054
+44,898,754
+2%
+Sanchez
+Daniel Hernandez
+28,784,331,776
+79,795,604
+-46%
+Cookie
+Ania Kruk
+28,659,733,522
+24,689,503
+-8%
+Montserrat Alternates
+Julieta Ulanovsky
+Sol Matas
+Juan Pablo del Peral
+Jacques Le Bailly
+28,343,476,583
+82,178,822
+-8%
+Hammersmith One
+Nicole Fally
+28,211,566,998
+66,305,292
+-14%
+Prata
+Cyreal
+27,771,985,827
+68,406,866
+-5%
+Quattrocento
+Impallari Type
+27,265,376,531
+37,324,101
+-17%
+Special Elite
+Astigmatic
+27,215,776,956
+62,061,957
+6%
+Bungee
+David Jonathan Ross
+26,869,357,606
+287,345,834
+-2%
+Concert One
+Johan Kallas
+Mihkel Virkus
+26,590,430,807
+24,847,091
+0%
+Sacramento
+Astigmatic
+26,079,738,065
+45,267,126
+-1%
+Marcellus
+Astigmatic
+25,173,535,788
+127,579,743
+2%
+Changa
+Eduardo Tunni
+25,159,515,265
+43,895,450
+-9%
+Paytone One
+Vernon Adams
+25,126,657,716
+32,615,972
+-36%
+Ramabhadra
+Purushoth Kumar Guttula
+25,047,294,939
+180,950,244
+-18%
+Source Serif 4
+Frank Grießhammer
+24,806,920,055
+334,934,498
+8%
+Cormorant
+Christian Thalmann
+24,682,168,760
+128,516,333
+-6%
+Spectral
+Production Type
+24,586,785,985
+117,018,304
+-18%
+Gudea
+Agustina Mingote
+24,566,091,867
+14,152,604
+-13%
+Asap Condensed
+Omnibus-Type
+24,428,150,595
+44,064,133
+6%
+Playfair Display SC
+Claus Eggers Sørensen
+24,048,322,140
+36,738,919
+2%
+Tangerine
+Toshi Omagari
+23,668,370,197
+36,355,924
+-14%
+IBM Plex Sans Arabic
+Mike Abbink
+Bold Monday
+Khajag Apelian
+Wael Morcos
+23,577,627,185
+152,326,988
+6%
+Space Mono
+Colophon Foundry
+23,533,357,718
+153,705,739
+-3%
+Neuton
+Brian Zick
+23,469,192,785
+34,034,770
+-2%
+Noto Sans Thai
+Google
+23,447,833,867
+178,322,340
+2%
+Oleo Script
+soytutype fonts
+23,229,823,200
+69,290,359
+-51%
+Cabin Condensed
+Impallari Type
+22,743,417,866
+16,435,892
+0%
+Pontano Sans
+Vernon Adams
+22,670,840,378
+11,374,759
+4%
+Lexend Deca
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+22,353,360,539
+119,187,698
+-4%
+Handlee
+Joe Prince
+22,343,058,430
+18,811,212
+-25%
+BenchNine
+Vernon Adams
+22,269,862,718
+13,347,227
+-10%
+Volkhov
+Cyreal
+22,218,038,811
+24,734,681
+-26%
+Secular One
+Michal Sahar
+22,054,577,750
+16,693,896
+3%
+Advent Pro
+VivaRado
+21,829,996,885
+39,650,509
+3%
+Economica
+Vicente Lamónaca
+21,680,587,443
+13,958,057
+10%
+Armata
+Viktoriya Grabowska
+21,585,532,143
+7,866,059
+-9%
+Staatliches
+Brian LaRossa
+Erica Carras
+21,409,834,767
+27,432,274
+-3%
+Vidaloka
+Cyreal
+21,226,698,417
+20,701,350
+-8%
+Khand
+Indian Type Foundry
+21,178,295,423
+57,175,100
+-1%
+Encode Sans
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+21,015,611,411
+54,250,636
+0%
+Ubuntu Mono
+Dalton Maag
+20,749,194,093
+24,443,145
+-2%
+Rowdies
+Jaikishan Patel
+20,722,652,661
+64,837,367
+8%
+Rock Salt
+Sideshow
+20,716,635,769
+21,485,877
+-3%
+Press Start 2P
+CodeMan38
+20,667,001,924
+74,511,400
+-11%
+Amaranth
+Gesine Todt
+20,469,331,954
+30,373,872
+0%
+Noto Serif TC
+Google
+20,438,766,994
+116,761,819
+3%
+Gothic A1
+HanYang I&C Co
+20,414,629,882
+60,349,424
+-9%
+Chewy
+Sideshow
+20,318,625,709
+16,551,067
+-1%
+Viga
+Fontstage
+19,924,905,640
+54,878,713
+-5%
+Nanum Gothic Coding
+Sandoll Communication
+19,793,630,333
+69,441,087
+-31%
+Playball
+Robert Leuschke
+19,568,953,522
+32,854,075
+-3%
+Noto Kufi Arabic
+Google
+19,534,732,231
+79,597,132
+-6%
+Sawarabi Mincho
+mshio
+19,389,395,654
+47,790,201
+-6%
+Be Vietnam Pro
+Lâm Bảo
+Tony Le
+ViệtAnh Nguyễn
+19,174,185,550
+148,847,676
+11%
+Sigmar One
+Vernon Adams
+19,169,158,662
+6,613,650
+11%
+Marck Script
+Denis Masharov
+19,057,532,182
+15,903,734
+-5%
+Merienda
+Eduardo Tunni
+18,975,215,446
+24,671,176
+-2%
+Audiowide
+Astigmatic
+18,715,273,008
+31,788,772
+-14%
+Candal
+Vernon Adams
+18,556,174,880
+6,052,724
+-2%
+Noto Sans Telugu
+Google
+18,530,977,374
+192,844,424
+-14%
+Bodoni Moda
+Owen Earl
+18,523,582,177
+201,883,746
+-5%
+Ruda
+Mariela Monsalve
+Angelina Sanchez
+18,435,043,205
+11,683,675
+2%
+Instrument Serif
+Rodrigo Fuenzalida
+Jordan Egstad
+18,352,145,295
+537,603,519
+0%
+Squada One
+Joe Prince
+18,251,653,586
+15,931,525
+5%
+Coming Soon
+Open Window
+18,160,228,125
+5,802,504
+-15%
+Actor
+Thomas Junold
+18,145,533,408
+32,291,109
+-10%
+Jura
+Daniel Johnson
+Cyreal
+18,045,003,348
+14,547,489
+-8%
+Noto Serif KR
+Google
+18,035,775,193
+105,431,648
+-7%
+Kreon
+Julia Petretta
+18,021,008,610
+11,023,507
+-7%
+Parisienne
+Astigmatic
+18,017,851,882
+22,425,152
+-1%
+Noto Sans Display
+Google
+17,778,725,343
+55,541,795
+-16%
+Ultra
+Astigmatic
+17,716,240,061
+16,372,428
+-4%
+Alice
+Ksenya Erulevich
+Cyreal
+17,710,107,477
+16,692,051
+-4%
+Arapey
+Eduardo Tunni
+17,670,508,971
+22,506,249
+-4%
+Fira Sans Extra Condensed
+Carrois Apostrophe
+17,554,409,048
+26,977,890
+-22%
+Baloo 2
+Ek Type
+17,426,602,750
+160,389,219
+3%
+Fredoka
+Milena Brandão
+Hafontia
+17,306,196,249
+287,544,057
+0%
+Homemade Apple
+Font Diner
+17,264,590,578
+32,763,407
+-1%
+PT Mono
+ParaType
+17,236,800,124
+34,067,669
+-2%
+Covered By Your Grace
+Kimberly Geswein
+17,200,606,629
+12,939,531
+9%
+Neucha
+Jovanny Lemonad
+17,183,901,281
+9,627,925
+-2%
+Fraunces
+Undercase Type
+Phaedra Charles
+Flavia Zimbardi
+17,161,883,306
+558,390,838
+11%
+Anek Telugu
+Ek Type
+16,901,388,579
+175,905,478
+-17%
+Unna
+Omnibus-Type
+16,869,049,157
+38,971,768
+-7%
+Padauk
+SIL International
+16,814,651,139
+3,325,627
+-1%
+Fugaz One
+LatinoType
+16,771,430,595
+41,234,254
+-31%
+Gravitas One
+Riccardo De Franceschi
+16,678,453,902
+149,009,074
+-30%
+Allura
+Robert Leuschke
+16,624,645,075
+57,288,037
+-3%
+Titan One
+Rodrigo Fuenzalida
+16,527,665,711
+66,565,497
+-50%
+Varela
+Joe Prince
+16,501,197,359
+16,793,505
+-4%
+Encode Sans Condensed
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+16,443,451,084
+33,250,049
+-2%
+Sorts Mill Goudy
+Barry Schwartz
+16,285,839,862
+32,142,547
+-5%
+Michroma
+Vernon Adams
+16,149,866,769
+28,346,135
+0%
+Zeyada
+Kimberly Geswein
+16,051,754,139
+360,249,288
+-32%
+Alata
+Spyros Zevelakis
+Eben Sorkin
+15,884,204,280
+76,898,323
+2%
+DM Serif Text
+Colophon Foundry
+15,827,673,823
+75,224,109
+-3%
+Lusitana
+Ana Paula Megda
+15,775,056,171
+22,896,263
+-9%
+Bad Script
+Gaslight
+15,616,336,673
+17,724,230
+-8%
+Monoton
+Vernon Adams
+15,548,663,141
+17,488,139
+-3%
+Nobile
+Vernon Adams
+15,390,024,004
+5,428,840
+14%
+Google Sans Flex
+Google
+15,315,121,294
+596,417,305
+4%
+Hind Vadodara
+Indian Type Foundry
+15,298,881,826
+14,238,162
+-12%
+Gruppo
+Vernon Adams
+15,252,453,811
+41,073,226
+-20%
+Shadows Into Light Two
+Kimberly Geswein
+15,140,851,481
+10,097,835
+-4%
+Rubik Mono One
+Hubert and Fischer
+14,998,527,911
+49,189,186
+-22%
+Crimson Pro
+Jacques Le Bailly
+14,856,986,860
+71,444,143
+-10%
+El Messiri
+Mohamed Gaber
+Jovanny Lemonad
+14,817,899,129
+30,759,369
+6%
+Tenor Sans
+Denis Masharov
+14,768,611,098
+76,317,676
+-9%
+Taviraj
+Cadson Demak
+14,535,897,328
+15,377,331
+-13%
+Balsamiq Sans
+Michael Angeles
+14,529,206,502
+17,436,291
+-13%
+Reenie Beanie
+James Grieshaber
+14,471,305,732
+28,061,992
+-15%
+Zen Kaku Gothic New
+Yoshimichi Ohira
+14,441,089,004
+186,419,223
+1%
+Unica One
+Eduardo Tunni
+14,426,610,799
+29,691,024
+-4%
+Carter One
+Vernon Adams
+14,296,387,877
+16,247,180
+2%
+Bevan
+Vernon Adams
+14,295,078,836
+16,561,386
+1%
+Berkshire Swash
+Astigmatic
+14,293,627,189
+19,520,931
+-1%
+Sawarabi Gothic
+mshio
+14,252,158,095
+34,876,611
+-7%
+Damion
+Vernon Adams
+14,094,664,807
+16,684,582
+-1%
+Pinyon Script
+Nicole Fally
+14,058,412,266
+59,185,659
+-1%
+Gochi Hand
+HT Fonts
+13,774,095,533
+21,231,371
+-12%
+Julius Sans One
+Luciano Vergara
+13,765,895,787
+15,623,130
+0%
+Adamina
+Cyreal
+13,684,438,515
+13,962,093
+2%
+Boogaloo
+John Vargas Beltrán
+13,615,830,427
+11,985,323
+-13%
+Nothing You Could Do
+Kimberly Geswein
+13,600,152,983
+19,469,817
+-22%
+Sintony
+Eduardo Rodriguez Tunni
+13,374,612,553
+10,713,699
+4%
+Khula
+Erin McLaughlin
+13,335,721,314
+18,269,519
+24%
+Glegoo
+Eduardo Tunni
+13,335,089,267
+7,687,809
+-21%
+VT323
+Peter Hull
+13,287,695,164
+45,790,455
+10%
+Mitr
+Cadson Demak
+13,260,533,011
+21,347,835
+8%
+Alex Brush
+Robert Leuschke
+13,216,067,441
+31,916,430
+4%
+Albert Sans
+Andreas Rasmussen
+13,194,635,984
+137,974,300
+9%
+Faustina
+Omnibus-Type
+13,175,722,287
+134,381,580
+-17%
+Yeseva One
+Jovanny Lemonad
+13,080,738,496
+27,846,060
+-5%
+Quantico
+MADType
+13,066,145,515
+37,076,211
+-9%
+Pragati Narrow
+Omnibus-Type
+12,997,221,316
+13,568,863
+-4%
+Syncopate
+Astigmatic
+12,992,162,591
+17,279,969
+-5%
+Alegreya Sans SC
+Juan Pablo del Peral
+HT Fonts
+12,931,089,247
+15,860,562
+1%
+League Spartan
+Matt Bailey
+Tyler Finck
+12,870,560,227
+110,439,662
+-8%
+Electrolize
+Gaslight
+12,848,855,822
+8,268,234
+1%
+Itim
+Cadson Demak
+12,717,584,978
+15,261,482
+-10%
+Instrument Sans
+Rodrigo Fuenzalida
+Jordan Egstad
+12,556,372,946
+323,038,975
+6%
+Cantata One
+Joana Correia
+12,498,663,354
+9,417,375
+14%
+DM Mono
+Colophon Foundry
+12,342,171,595
+194,829,293
+10%
+Geist
+Andrés Briganti
+Mateo Zaragoza
+Guillermo Rauch
+Evil Rabbit
+José Rago
+Facundo Santana
+12,337,877,198
+480,574,003
+11%
+Voltaire
+Yvonne Schüttler
+12,336,807,584
+4,307,799
+3%
+Eczar
+Rosetta
+Vaibhav Singh
+12,311,812,883
+20,518,196
+-40%
+Noto Serif SC
+Google
+12,240,920,433
+105,470,485
+-6%
+Cousine
+Steve Matteson
+12,239,517,171
+21,071,855
+2%
+Crafty Girls
+Tart Workshop
+12,142,801,450
+2,069,870
+-21%
+Enriqueta
+FontFuror
+12,072,462,933
+6,509,069
+-21%
+Coda
+Vernon Adams
+12,013,691,014
+16,038,728
+5%
+Hind Guntur
+Indian Type Foundry
+11,925,899,950
+12,188,123
+-9%
+Newsreader
+Production Type
+11,908,152,401
+327,730,534
+13%
+Aleo
+Alessio Laiso
+11,860,014,940
+59,275,350
+2%
+Forum
+Denis Masharov
+11,763,517,648
+31,950,897
+5%
+Italianno
+Robert Leuschke
+11,634,689,839
+18,459,340
+-2%
+Molengo
+Denis Jacquerye
+11,552,287,143
+2,456,155
+-2%
+IBM Plex Sans Condensed
+Mike Abbink
+Bold Monday
+11,495,728,673
+52,060,681
+3%
+Unbounded
+NaN
+11,487,656,668
+154,248,589
+17%
+Basic
+Magnus Gaarde
+11,358,343,037
+13,573,952
+4%
+Red Hat Text
+MCKL
+11,341,508,406
+78,354,379
+3%
+Roboto Serif
+Commercial Type
+Greg Gazdowicz
+11,301,340,859
+75,187,516
+-5%
+Lalezar
+Borna Izadpanah
+11,256,828,094
+22,217,919
+-4%
+Arsenal
+Andrij Shevchenko
+11,236,435,930
+26,104,180
+5%
+Gelasio
+Eben Sorkin
+11,230,340,571
+37,695,202
+-11%
+Epilogue
+Tyler Finck
+ETC
+11,081,488,108
+219,280,303
+-1%
+Rambla
+Martin Sommaruga
+10,886,593,652
+3,139,405
+5%
+Creepster
+Sideshow
+10,875,862,579
+37,702,926
+-24%
+Pangolin
+Kevin Burke
+10,867,421,783
+15,056,548
+0%
+Days One
+Jovanny Lemonad
+10,852,550,272
+10,677,710
+-14%
+Sen
+Kosal Sen
+10,849,329,991
+37,126,832
+-11%
+Just Another Hand
+Astigmatic
+10,810,470,325
+11,248,306
+1%
+Calligraffitti
+Open Window
+10,760,848,255
+5,446,507
+-7%
+Allerta
+Matt McInerney
+10,695,997,482
+5,321,716
+-6%
+Shrikhand
+Jonny Pinhorn
+10,688,447,261
+13,501,871
+35%
+Libre Caslon Text
+Impallari Type
+10,563,260,766
+67,948,614
+3%
+Sarala
+HT Fonts
+Andres Torresi
+10,540,742,431
+11,840,730
+-6%
+Courier Prime
+Alan Dague-Greene
+10,464,327,881
+72,125,861
+0%
+Saira Semi Condensed
+Omnibus-Type
+10,463,329,778
+19,606,216
+0%
+Literata
+TypeTogether
+10,420,255,111
+75,866,686
+6%
+Alef
+Hagilda
+Mushon Zer-Aviv
+10,398,890,853
+8,351,933
+9%
+Mr Dafoe
+Sudtipos
+10,385,729,109
+18,864,603
+-1%
+Readex Pro
+Thomas Jockin
+Nadine Chahine
+Bonnie Shaver-Troup
+Santiago Orozco
+Héctor Gómez
+10,385,447,780
+75,811,582
+9%
+PT Serif Caption
+ParaType
+10,385,280,101
+8,212,186
+5%
+Aldrich
+MADType
+10,357,005,536
+10,322,017
+-8%
+Scada
+Jovanny Lemonad
+10,185,921,558
+5,282,252
+-16%
+Abhaya Libre
+Mooniak
+10,078,444,119
+28,150,286
+-19%
+Kameron
+Vernon Adams
+10,030,781,369
+10,889,645
+23%
+Leckerli One
+Gesine Todt
+10,020,593,508
+12,788,333
+7%
+Commissioner
+Kostas Bartsokas
+10,008,723,572
+49,502,043
+3%
+Cabin Sketch
+Impallari Type
+9,970,286,889
+10,287,796
+-5%
+Six Caps
+Vernon Adams
+9,922,049,957
+11,999,453
+-1%
+Sofia Sans
+Lettersoup
+Botio Nikoltchev
+Ani Petrova
+9,912,531,938
+85,214,719
+1%
+Rancho
+Sideshow
+9,910,678,963
+5,363,054
+-6%
+Allerta Stencil
+Matt McInerney
+9,800,013,659
+7,067,911
+-8%
+Karma
+Indian Type Foundry
+9,769,838,492
+10,686,968
+-10%
+Kosugi Maru
+MOTOYA
+9,695,779,130
+33,130,254
+-3%
+Anonymous Pro
+Mark Simonson
+9,652,858,366
+21,293,906
+-2%
+Noto Sans Devanagari
+Google
+9,614,152,442
+102,048,290
+5%
+Zen Maru Gothic
+Yoshimichi Ohira
+9,610,985,742
+107,667,951
+-5%
+Share Tech Mono
+Carrois Apostrophe
+9,604,798,933
+50,350,129
+0%
+Mate
+Eduardo Tunni
+9,604,561,857
+20,547,463
+54%
+Antic
+Santiago Orozco
+9,577,599,525
+2,717,665
+-20%
+Overlock
+Dario Manuel Muhafara
+9,550,421,307
+5,444,325
+-10%
+Marvel
+Carolina Trebol
+9,547,195,073
+5,988,183
+-30%
+Copse
+Dan Rhatigan
+9,451,920,927
+4,315,125
+-7%
+Hanken Grotesk
+Alfredo Marco Pradil
+Hanken Design Co.
+9,433,003,185
+215,017,668
+12%
+Aclonica
+Astigmatic
+9,410,922,756
+13,406,301
+22%
+Pridi
+Cadson Demak
+9,379,862,185
+11,121,686
+-1%
+Baskervville
+ANRT
+9,356,812,754
+67,798,371
+-10%
+Nanum Pen Script
+Sandoll Communication
+9,299,284,454
+34,256,572
+5%
+Bai Jamjuree
+Cadson Demak
+9,263,740,995
+36,210,941
+12%
+Geologica
+Monokrom
+Sindre Bremnes
+Frode Helland
+9,255,282,858
+114,245,682
+4%
+Gilda Display
+Eduardo Tunni
+9,218,290,770
+41,387,405
+6%
+Telex
+HT Fonts
+Andres Torresi
+9,066,461,761
+5,858,151
+-36%
+Syne
+Bonjour Monde
+Lucas Descroix
+George Triantafyllakos
+9,051,885,794
+101,298,393
+-6%
+Mukta Malar
+Ek Type
+9,032,837,538
+17,911,861
+-13%
+Comic Neue
+Craig Rozynski
+Hrant Papazian
+8,985,737,771
+72,058,240
+-1%
+Niconne
+Vernon Adams
+8,976,348,562
+8,408,501
+17%
+Share
+Carrois Apostrophe
+8,960,182,143
+9,448,410
+-11%
+Noto Naskh Arabic
+Google
+8,920,489,413
+81,559,189
+-7%
+Rufina
+Martin Sommaruga
+8,892,643,949
+12,219,706
+-1%
+Delius
+Natalia Raices
+8,873,994,318
+49,979,812
+-61%
+Onest
+Dmitri Voloshin
+Andrey Kudryavtsev
+8,838,577,571
+257,738,721
+6%
+Fredericka the Great
+Tart Workshop
+8,799,018,566
+9,988,147
+-4%
+Spinnaker
+Elena Albertoni
+8,725,284,870
+9,114,279
+7%
+Saira Extra Condensed
+Omnibus-Type
+8,713,818,961
+17,785,445
+-21%
+Caveat Brush
+Impallari Type
+8,698,938,280
+20,554,782
+15%
+Kumbh Sans
+Saurabh Sharma
+8,669,096,855
+49,160,789
+-3%
+Yrsa
+Rosetta
+Anna Giedryś
+David Březina
+8,656,599,728
+10,303,065
+-8%
+Arbutus Slab
+Karolina Lach
+8,589,498,606
+6,593,458
+-11%
+Lustria
+MADType
+8,524,686,076
+7,003,140
+-30%
+Jockey One
+TypeTogether
+8,517,268,252
+4,059,939
+0%
+Jaldi
+Omnibus-Type
+8,449,847,794
+3,777,093
+-4%
+Noto Sans Khmer
+Google
+8,445,339,435
+255,855,801
+-4%
+Palanquin
+Pria Ravichandran
+8,443,396,133
+13,787,688
+-25%
+Cinzel Decorative
+Natanael Gama
+8,409,144,806
+33,841,558
+21%
+Noto Sans Tamil
+Google
+8,408,428,692
+81,254,506
+-2%
+Atkinson Hyperlegible
+Braille Institute
+Applied Design Works
+Elliott Scott
+Megan Eiswerth
+Linus Boman
+Theodore Petrosky
+8,387,575,905
+89,343,779
+5%
+Krub
+Cadson Demak
+8,351,374,851
+35,579,389
+-13%
+Limelight
+Nicole Fally
+Sorkin Type
+8,284,410,954
+13,046,391
+0%
+Coustard
+Vernon Adams
+8,282,550,627
+3,807,362
+-6%
+Libre Barcode 39
+Lasse Fister
+8,262,796,584
+46,484,006
+-7%
+Londrina Solid
+Marcelo Magalhães
+8,256,711,977
+12,389,506
+2%
+Mada
+Khaled Hosny
+Paul D. Hunt
+8,221,698,291
+16,667,702
+0%
+Rochester
+Sideshow
+8,209,696,666
+4,411,692
+-13%
+Sriracha
+Cadson Demak
+8,148,955,628
+15,726,987
+0%
+Bowlby One SC
+Vernon Adams
+8,111,465,352
+12,851,384
+-20%
+Nixie One
+Jovanny Lemonad
+8,070,452,810
+10,762,198
+32%
+Marmelad
+Cyreal
+Manvel Shmavonyan
+8,043,092,373
+6,646,714
+-43%
+Racing Sans One
+Impallari Type
+8,015,745,809
+20,385,802
+-19%
+Fira Mono
+Carrois Apostrophe
+7,880,358,511
+21,056,679
+0%
+Shippori Mincho
+FONTDASU
+7,806,738,576
+82,257,533
+-9%
+Fauna One
+Eduardo Tunni
+7,715,383,787
+3,810,488
+-6%
+Noto Sans Mono
+Google
+7,677,170,140
+59,121,787
+13%
+The Girl Next Door
+Kimberly Geswein
+7,660,719,538
+1,778,704
+-4%
+Martel Sans
+Dan Reynolds
+Mathieu Réguer
+7,631,177,222
+10,589,207
+2%
+Schoolbell
+Font Diner
+7,606,294,229
+5,721,649
+-5%
+Rammetto One
+Vernon Adams
+7,505,019,576
+32,264,146
+-16%
+Goudy Bookletter 1911
+Barry Schwartz
+7,502,188,091
+6,090,844
+-1%
+Average
+Eduardo Tunni
+7,493,342,245
+3,853,937
+-7%
+Carme
+Rubén Prol
+7,480,427,823
+1,638,597
+-11%
+Contrail One
+Riccardo De Franceschi
+7,476,766,462
+5,640,720
+-63%
+Cherry Cream Soda
+Font Diner
+7,438,194,495
+2,522,055
+-5%
+Judson
+Daniel Johnson
+7,405,150,505
+7,496,673
+4%
+Unkempt
+Sideshow
+7,338,384,026
+2,192,632
+-7%
+Carrois Gothic
+Carrois Apostrophe
+7,329,250,296
+4,245,936
+-30%
+Magra
+FontFuror
+7,301,349,362
+3,871,036
+-23%
+Geist Mono
+Andrés Briganti
+Mateo Zaragoza
+Guillermo Rauch
+Evil Rabbit
+José Rago
+Facundo Santana
+7,265,919,815
+277,882,546
+15%
+Annie Use Your Telescope
+Kimberly Geswein
+7,249,808,879
+45,756,980
+-8%
+Black Han Sans
+Zess Type
+7,237,649,860
+38,951,951
+4%
+Oranienbaum
+Oleg Pospelov
+Jovanny Lemonad
+7,235,149,661
+10,480,933
+7%
+Antonio
+Vernon Adams
+7,227,818,873
+49,125,748
+-4%
+Bubblegum Sans
+Sudtipos
+7,201,459,283
+9,146,336
+-10%
+Belleza
+Eduardo Tunni
+7,168,313,107
+26,398,367
+-1%
+Marcellus SC
+Astigmatic
+7,156,913,209
+13,999,702
+19%
+Reem Kufi
+Khaled Hosny
+Santiago Orozco
+7,088,724,174
+17,858,034
+8%
+Waiting for the Sunrise
+Kimberly Geswein
+7,029,307,731
+4,039,063
+-17%
+Fira Code
+The Mozilla Foundation
+Telefonica S.A.
+Nikita Prokopov
+6,947,551,041
+63,957,987
+-9%
+Mate SC
+Eduardo Tunni
+6,943,743,824
+1,756,017
+-31%
+Noto Sans Bengali
+Google
+6,893,820,061
+58,938,751
+16%
+GFS Didot
+Greek Font Society
+6,775,871,042
+25,731,007
+-21%
+Sofia
+LatinoType
+6,681,114,372
+13,459,321
+0%
+Cutive Mono
+Vernon Adams
+6,662,783,280
+14,934,483
+0%
+Walter Turncoat
+Sideshow
+6,654,690,422
+2,316,005
+-12%
+Radley
+Vernon Adams
+6,653,326,921
+9,636,279
+14%
+Blinker
+Juergen Huber
+6,639,766,624
+19,517,339
+-2%
+Trocchi
+Vernon Adams
+6,614,688,546
+6,646,206
+16%
+Ovo
+Nicole Fally
+6,602,820,673
+12,874,820
+-7%
+Caudex
+Nidud
+6,497,739,201
+7,982,343
+-13%
+Lateef
+SIL International
+6,490,156,892
+14,444,308
+20%
+Doppio One
+Szymon Celej
+6,456,567,273
+2,151,707
+-17%
+Rosario
+Omnibus-Type
+6,449,428,293
+6,782,990
+-1%
+Alumni Sans
+Robert Leuschke
+6,396,844,472
+21,219,320
+31%
+STIX Two Text
+Tiro Typeworks
+Ross Mills
+John Hudson
+Paul Hanslow
+6,378,854,141
+40,794,988
+1%
+Mali
+Cadson Demak
+6,301,164,854
+9,862,777
+-18%
+Yesteryear
+Astigmatic
+6,215,433,921
+6,393,272
+-15%
+Grand Hotel
+Astigmatic
+6,189,342,709
+7,804,621
+-9%
+Average Sans
+Eduardo Tunni
+6,188,250,170
+5,423,601
+-10%
+Material Symbols Sharp
+UNKNOWN
+6,175,928,568
+62,354,604
+-7%
+Metrophobic
+Vernon Adams
+6,101,650,682
+6,742,621
+2%
+Biryani
+Dan Reynolds
+Mathieu Réguer
+6,095,090,598
+46,660,469
+0%
+Andika
+SIL International
+6,077,847,385
+21,086,856
+-31%
+Oxanium
+Severin Meyer
+5,989,756,313
+43,969,572
+-5%
+Yatra One
+Catherine Leigh Schmidt
+5,976,545,289
+9,729,034
+-6%
+Alegreya SC
+Juan Pablo del Peral
+HT Fonts
+5,971,349,389
+8,035,763
+65%
+Graduate
+Eduardo Tunni
+5,966,417,487
+10,532,722
+3%
+Lemonada
+Mohamed Gaber
+Eduardo Tunni
+5,963,774,258
+16,308,829
+20%
+Love Ya Like A Sister
+Kimberly Geswein
+5,908,955,581
+4,970,960
+-8%
+Corben
+Vernon Adams
+5,897,530,617
+9,003,245
+5%
+Knewave
+Tyler Finck
+5,866,855,720
+18,051,901
+-24%
+Niramit
+Cadson Demak
+5,853,120,138
+12,322,322
+10%
+Macondo
+John Vargas Beltrán
+5,845,610,883
+3,478,988
+-64%
+Google Sans Code
+Google
+Universal Thirst
+5,837,195,814
+87,283,717
+-6%
+Norican
+Vernon Adams
+5,830,965,945
+7,208,180
+0%
+Petit Formal Script
+Impallari Type
+5,782,906,924
+11,530,955
+-4%
+BIZ UDPGothic
+Type Bank Co.
+Morisawa Inc.
+5,751,393,822
+46,177,126
+4%
+League Gothic
+Tyler Finck
+Caroline Hadilaksono
+Micah Rich
+5,749,533,309
+37,889,374
+2%
+Hanuman
+Danh Hong
+5,738,991,668
+4,297,976
+17%
+Bowlby One
+Vernon Adams
+5,737,497,506
+11,583,505
+-16%
+Krona One
+Yvonne Schüttler
+5,686,600,689
+14,766,563
+-1%
+Allan
+Anton Koovit
+5,659,303,145
+2,659,644
+1%
+Averia Serif Libre
+Dan Sayers
+5,638,478,327
+22,736,376
+-5%
+Mandali
+Purushoth Kumar Guttula
+5,636,452,741
+9,314,191
+-12%
+Cedarville Cursive
+Kimberly Geswein
+5,628,334,705
+13,278,235
+-9%
+Suez One
+Michal Sahar
+5,628,244,540
+11,244,636
+-6%
+Laila
+Indian Type Foundry
+5,623,936,776
+3,730,530
+21%
+Slabo 13px
+John Hudson
+5,610,795,480
+2,245,197
+-5%
+Homenaje
+Constanza Artigas Preller
+Agustina Mingote
+5,610,763,345
+2,277,744
+5%
+Markazi Text
+Borna Izadpanah
+Florian Runge
+Fiona Ross
+5,610,475,435
+7,672,030
+27%
+Chelsea Market
+Tart Workshop
+5,585,399,810
+30,031,629
+6%
+Sansita
+Omnibus-Type
+5,579,800,591
+11,687,704
+22%
+Playfair
+Claus Eggers Sørensen
+5,562,917,833
+74,796,400
+-7%
+Cutive
+Vernon Adams
+5,556,811,725
+9,490,474
+23%
+La Belle Aurore
+Kimberly Geswein
+5,518,713,424
+11,882,509
+-2%
+Capriola
+Viktoriya Grabowska
+5,513,091,917
+4,350,899
+-9%
+Dela Gothic One
+artakana
+5,502,802,159
+58,533,945
+10%
+Rethink Sans
+Hans Thiessen
+5,453,404,448
+74,158,994
+-8%
+Kristi
+Birgit Pulk
+5,413,113,280
+5,690,897
+14%
+Do Hyeon
+Woowahan Brothers
+5,372,008,525
+21,016,569
+3%
+Convergence
+Nicolás Silva
+John Vargas Beltrán
+5,303,060,795
+1,846,756
+2%
+Amita
+Eduardo Tunni
+Brian Bonislawsky
+5,268,603,969
+18,365,242
+-17%
+Fontdiner Swanky
+Font Diner
+5,211,682,386
+2,951,665
+-52%
+Halant
+Indian Type Foundry
+5,192,984,335
+8,358,368
+-16%
+Palanquin Dark
+Pria Ravichandran
+5,184,557,462
+11,526,706
+-44%
+Just Me Again Down Here
+Kimberly Geswein
+5,160,650,465
+7,148,224
+-11%
+Arizonia
+Robert Leuschke
+5,130,871,065
+6,674,254
+9%
+Herr Von Muellerhoff
+Sudtipos
+5,107,784,118
+8,233,879
+-7%
+Cormorant Infant
+Christian Thalmann
+5,090,022,338
+51,594,089
+6%
+Holtwood One SC
+Vernon Adams
+5,073,050,638
+1,919,779
+2%
+Puritan
+Ben Weiner
+5,053,146,465
+2,384,737
+14%
+Bentham
+Ben Weiner
+5,050,313,650
+10,170,562
+-1%
+IM Fell English
+Igino Marini
+5,039,561,389
+13,359,876
+22%
+Noto Serif Bengali
+Google
+5,027,638,266
+21,203,507
+4%
+Podkova
+Cyreal
+5,023,687,730
+6,352,306
+-4%
+Alike
+Sveta Sebyakina
+Cyreal
+5,001,391,874
+3,885,696
+0%
+Silkscreen
+Jason Kottke
+4,968,446,510
+19,652,106
+15%
+Vazirmatn
+Saber Rastikerdar
+4,853,462,477
+43,734,634
+-15%
+Lemon
+Eduardo Tunni
+4,843,563,363
+2,089,341
+55%
+Golos Text
+Alexandra Korolkova
+Vitaly Kuzmin
+4,843,480,109
+70,000,258
+-1%
+Petrona
+Ringo R. Seeber
+4,819,940,586
+20,065,915
+-11%
+Cambay
+Pooja Saxena
+4,801,605,852
+4,546,052
+-6%
+Short Stack
+James Grieshaber
+4,799,997,707
+2,459,514
+-55%
+Rozha One
+Indian Type Foundry
+4,749,279,345
+10,399,080
+15%
+Alexandria
+Mohamed Gaber
+Julieta Ulanovsky
+4,745,922,957
+65,013,549
+31%
+Rye
+Nicole Fally
+4,713,690,644
+17,339,600
+11%
+Lekton
+ISIA Urbino
+4,706,360,800
+3,933,352
+4%
+Athiti
+Cadson Demak
+4,683,075,242
+7,625,172
+-2%
+Trirong
+Cadson Demak
+4,680,350,396
+12,527,581
+-12%
+Mrs Saint Delafield
+Sudtipos
+4,659,891,585
+26,261,123
+7%
+Happy Monkey
+Brenda Gallo
+4,644,255,420
+3,743,254
+-16%
+Libre Bodoni
+Pablo Impallari
+Rodrigo Fuenzalida
+4,637,186,752
+27,758,893
+-2%
+Sofia Sans Condensed
+Lettersoup
+Botio Nikoltchev
+Ani Petrova
+4,622,685,491
+39,033,396
+17%
+Fanwood Text
+Barry Schwartz
+4,606,013,440
+4,499,612
+17%
+Kelly Slab
+Denis Masharov
+4,586,456,276
+3,349,241
+-35%
+Nanum Brush Script
+Sandoll Communication
+4,564,733,945
+8,561,080
+2%
+Crushed
+Astigmatic
+4,552,526,220
+1,312,215
+1%
+Ceviche One
+Miguel Hernandez
+4,550,100,394
+1,625,094
+-24%
+Sue Ellen Francisco
+Kimberly Geswein
+4,543,087,545
+2,776,076
+-12%
+Inder
+Sorkin Type
+4,528,818,361
+3,166,094
+-18%
+Prosto One
+Jovanny Lemonad
+Pavel Emelyanov
+4,516,066,311
+3,599,836
+-4%
+Zen Old Mincho
+Yoshimichi Ohira
+4,473,108,499
+50,922,018
+9%
+Noto Sans Hebrew
+Google
+4,449,306,517
+38,838,753
+4%
+Calistoga
+Yvonne Schüttler
+Sorkin Type
+Eben Sorkin
+4,419,720,305
+20,041,488
+-11%
+Pattaya
+Cadson Demak
+4,407,301,772
+9,961,873
+3%
+Charm
+Cadson Demak
+4,378,723,199
+12,106,076
+5%
+Seaweed Script
+Neapolitan
+4,360,173,604
+6,281,956
+-4%
+Miriam Libre
+Michal Sahar
+4,348,393,055
+3,900,289
+7%
+Slackey
+Sideshow
+4,307,077,332
+2,509,030
+-14%
+Metamorphous
+James Grieshaber
+4,274,220,899
+4,362,405
+-3%
+IBM Plex Sans JP
+Mike Abbink
+Bold Monday
+4,257,119,485
+19,244,328
+10%
+Overpass Mono
+Delve Withrington
+Dave Bailey
+Thomas Jockin
+4,255,469,033
+20,173,196
+-53%
+Freckle Face
+Astigmatic
+4,251,995,519
+1,634,446
+-14%
+Stardos Stencil
+Vernon Adams
+4,247,971,246
+12,670,339
+1%
+Andada Pro
+HT Fonts
+Carolina Giovagnoli
+4,243,332,268
+48,382,095
+-61%
+IM Fell English SC
+Igino Marini
+4,226,932,747
+8,481,012
+15%
+Radio Canada
+Charles Daoud
+Coppers and Brasses
+Alexandre Saumier Demers
+Jacques Le Bailly
+4,197,935,701
+39,930,581
+-9%
+Oxygen Mono
+Vernon Adams
+4,190,988,622
+6,293,340
+-8%
+Pompiere
+Karolina Lach
+4,187,363,569
+5,441,768
+-26%
+UnifrakturMaguntia
+j. 'mach' wust
+4,178,472,834
+10,830,987
+7%
+Noto Sans Malayalam
+Google
+4,177,425,116
+24,619,217
+-4%
+Pirata One
+Rodrigo Fuenzalida
+Nicolas Massi
+4,176,373,308
+14,596,338
+5%
+Duru Sans
+Onur Yazıcıgil
+4,176,183,753
+2,244,048
+-19%
+Mako
+Vernon Adams
+4,160,895,560
+1,550,082
+-10%
+Aladin
+Sudtipos
+4,157,269,680
+4,388,720
+11%
+Jua
+Woowahan Brothers
+4,140,290,760
+35,981,142
+14%
+Montez
+Astigmatic
+4,109,219,131
+3,642,968
+2%
+Brawler
+Cyreal
+4,097,279,093
+2,665,767
+2%
+Castoro
+Tiro Typeworks
+John Hudson
+Paul Hanslow
+Kaja Słojewska
+4,090,146,848
+12,217,349
+-11%
+Skranji
+Neapolitan
+4,089,834,923
+4,309,220
+-34%
+Mountains of Christmas
+Tart Workshop
+4,084,205,124
+13,341,841
+9%
+Bungee Inline
+David Jonathan Ross
+4,065,266,502
+4,876,342
+-21%
+Noto Sans Symbols
+Google
+4,064,181,848
+20,405,604
+-44%
+Nova Square
+Wojciech Kalinowski
+4,000,260,890
+8,308,788
+100%
+Spicy Rice
+Astigmatic
+3,983,533,414
+2,196,282
+-10%
+Give You Glory
+Kimberly Geswein
+3,936,174,578
+3,147,910
+-9%
+Noto Nastaliq Urdu
+Google
+3,928,064,516
+68,057,476
+3%
+IM Fell DW Pica
+Igino Marini
+3,920,354,101
+3,239,716
+2%
+Sniglet
+Haley Fiege
+3,911,233,685
+6,525,523
+-15%
+Gabriela
+Eduardo Tunni
+3,872,967,148
+5,579,315
+-6%
+Rasa
+Rosetta
+Anna Giedryś
+David Březina
+3,865,863,439
+3,786,707
+-17%
+Wallpoet
+Lars Berggren
+3,851,325,296
+5,267,670
+2%
+Poly
+Nicolás Silva
+3,848,557,333
+3,325,734
+-11%
+Quando
+Joana Correia
+3,842,648,903
+4,107,720
+4%
+Lexend Giga
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+3,796,910,445
+59,327,828
+-12%
+Megrim
+Daniel Johnson
+3,753,817,530
+4,629,595
+18%
+Anaheim
+Vernon Adams
+3,741,293,939
+10,640,180
+22%
+Denk One
+Sorkin Type
+3,725,974,796
+1,914,485
+-12%
+Darker Grotesque
+Gabriel Lam
+ViệtAnh Nguyễn
+3,714,265,893
+13,108,333
+-4%
+M PLUS 1
+Coji Morishita
+3,706,712,360
+33,226,245
+9%
+Chonburi
+Cadson Demak
+3,696,015,079
+7,654,761
+-10%
+K2D
+Cadson Demak
+3,678,137,116
+9,903,701
+-2%
+Tauri
+Yvonne Schüttler
+3,660,336,919
+1,252,885
+-13%
+Rubik Bubbles
+NaN
+Luke Prowse
+3,641,323,669
+2,278,156
+-12%
+Mr De Haviland
+Sudtipos
+3,606,895,030
+3,924,316
+-1%
+Oleo Script Swash Caps
+soytutype fonts
+3,601,527,176
+3,601,444
+-27%
+Eater
+Typomondo
+3,596,151,937
+17,295,528
+5%
+Orienta
+Eduardo Tunni
+3,586,680,181
+1,837,071
+3%
+Dawning of a New Day
+Kimberly Geswein
+3,570,608,717
+5,055,835
+-11%
+Amethysta
+Cyreal
+3,554,605,272
+2,197,258
+-4%
+Alatsi
+Spyros Zevelakis
+Eben Sorkin
+3,549,928,313
+7,685,710
+-15%
+Averia Libre
+Dan Sayers
+3,535,001,492
+8,805,433
+-9%
+Kurale
+Eduardo Tunni
+3,491,362,018
+3,586,425
+3%
+Qwigley
+Robert Leuschke
+3,467,193,913
+9,112,554
+-68%
+Baloo Bhaijaan 2
+Ek Type
+3,461,134,272
+14,191,579
+33%
+Chango
+Fontstage
+3,452,690,280
+19,339,373
+5%
+Buenard
+Gustavo Ibarra
+3,448,949,326
+3,370,883
+-15%
+Mouse Memoirs
+Astigmatic
+3,444,077,784
+6,750,907
+-14%
+David Libre
+Monotype Imaging Inc.
+SIL International
+Meir Sadan
+3,431,227,763
+5,695,764
+44%
+Mallanna
+Purushoth Kumar Guttula
+3,403,259,405
+4,048,721
+-34%
+Noto Serif Display
+Google
+3,389,693,505
+27,183,480
+-3%
+Italiana
+Santiago Orozco
+3,379,962,112
+21,211,914
+16%
+Koulen
+Danh Hong
+3,377,430,836
+6,503,067
+4%
+Federo
+Cyreal
+3,374,326,367
+2,805,016
+19%
+IM Fell Double Pica
+Igino Marini
+3,374,248,936
+2,076,766
+17%
+Geo
+Ben Weiner
+3,347,728,662
+15,114,689
+-12%
+Maitree
+Cadson Demak
+3,344,005,576
+4,581,411
+2%
+Quintessential
+Astigmatic
+3,333,610,877
+4,804,495
+17%
+Fjord One
+Viktoriya Grabowska
+3,318,848,619
+7,174,591
+1%
+Mukta Vaani
+Ek Type
+3,304,238,498
+5,302,904
+-65%
+Amiko
+Impallari Type
+3,295,591,589
+5,474,725
+8%
+Poller One
+Yvonne Schüttler
+3,294,376,536
+4,776,038
+-65%
+Baumans
+Cyreal
+3,274,472,451
+1,988,537
+3%
+Loved by the King
+Kimberly Geswein
+3,270,883,643
+1,500,565
+-13%
+Frijole
+Sideshow
+3,268,823,352
+4,952,491
+14%
+Proza Libre
+Jasper de Waard
+3,242,020,880
+21,155,089
+-16%
+Wire One
+Cyreal
+3,232,431,133
+1,728,296
+2%
+Strait
+Eduardo Tunni
+3,228,065,255
+1,522,175
+2%
+Salsa
+John Vargas Beltrán
+3,184,935,241
+2,807,503
+-3%
+Belgrano
+LatinoType
+3,180,391,963
+1,420,225
+-22%
+Sunflower
+JIKJISOFT
+3,157,258,809
+8,336,173
+9%
+Kranky
+Sideshow
+3,153,716,722
+2,016,150
+-11%
+Cambo
+HT Fonts
+Carolina Giovagnoli
+Andres Torresi
+3,152,228,971
+3,304,910
+48%
+Cormorant SC
+Christian Thalmann
+3,147,751,544
+10,848,072
+1%
+Expletus Sans
+Designtown
+3,138,489,674
+2,800,009
+-1%
+Fondamento
+Astigmatic
+3,119,802,905
+8,253,515
+12%
+Oregano
+Astigmatic
+3,118,464,136
+2,965,380
+-5%
+Patrick Hand SC
+Patrick Wagesreiter
+3,105,516,941
+2,638,610
+-18%
+Shanti
+Vernon Adams
+3,054,397,398
+1,662,508
+9%
+Grandstander
+Tyler Finck
+ETC
+3,046,689,901
+14,047,088
+3%
+Bellefair
+Nick Shinn
+Liron Lavi Turkenic
+3,033,453,363
+11,604,193
+13%
+Meddon
+Vernon Adams
+3,017,552,093
+4,653,211
+-1%
+Goldman
+Jaikishan Patel
+3,013,442,803
+25,451,666
+-6%
+IBM Plex Sans Thai
+Mike Abbink
+Bold Monday
+2,997,341,651
+37,568,774
+-2%
+Tienne
+Vernon Adams
+2,994,203,384
+3,177,193
+-15%
+Suranna
+Purushoth Kumar Guttula
+2,980,727,932
+2,762,976
+7%
+Clicker Script
+Astigmatic
+2,970,733,861
+2,555,229
+-3%
+Over the Rainbow
+Kimberly Geswein
+2,957,703,440
+5,256,081
+9%
+Gabarito
+Naipe Foundry
+Leandro Assis
+Álvaro Franca
+Felipe Casaprima
+2,954,830,552
+37,772,488
+26%
+BioRhyme
+Aoife Mooney
+2,949,194,099
+6,427,733
+-17%
+Livvic
+LV=
+Jacques Le Bailly
+2,938,649,904
+9,204,515
+0%
+Georama
+Production Type
+2,932,289,498
+17,189,307
+-1%
+Kadwa
+Sol Matas
+2,915,625,652
+3,953,014
+-7%
+Finger Paint
+Carrois Apostrophe
+2,914,516,710
+3,883,337
+11%
+Stint Ultra Condensed
+Astigmatic
+2,914,215,890
+1,550,793
+-12%
+Julee
+Julián Tunni
+2,911,474,446
+1,962,738
+-9%
+Kosugi
+MOTOYA
+2,909,553,035
+7,411,229
+-9%
+Port Lligat Slab
+Tipo
+2,906,349,575
+968,014
+-20%
+Raleway Dots
+Matt McInerney
+Pablo Impallari
+Rodrigo Fuenzalida
+Brenda Gallo
+2,897,669,168
+3,902,863
+-22%
+McLaren
+Astigmatic
+2,887,558,257
+2,856,771
+-42%
+Vast Shadow
+Nicole Fally
+2,884,002,612
+2,980,570
+-2%
+Headland One
+Gary Lonergan
+2,865,611,112
+1,879,572
+-39%
+Kotta One
+Ania Kruk
+2,835,094,656
+1,080,548
+-15%
+Imprima
+Eduardo Tunni
+2,830,270,776
+2,925,942
+-3%
+Nova Mono
+Wojciech Kalinowski
+2,819,359,419
+3,494,909
+-7%
+Balthazar
+Dario Manuel Muhafara
+2,812,409,468
+3,686,819
+-12%
+STIX Two Math
+Tiro Typeworks
+Ross Mills
+John Hudson
+Paul Hanslow
+2,811,070,096
+6,492,303
+28%
+Lily Script One
+Julia Petretta
+2,803,214,704
+3,698,792
+12%
+Rouge Script
+Sabrina Mariela Lopez
+2,799,564,135
+4,882,639
+6%
+Shojumaru
+Astigmatic
+2,799,329,861
+2,499,275
+5%
+Prociono
+Barry Schwartz
+2,773,849,144
+2,502,208
+-17%
+Gurajada
+Purushoth Kumar Guttula
+2,755,334,366
+3,216,586
+6%
+Ruslan Display
+Oleg Snarsky
+Denis Masharov
+Vladimir Rabdu
+2,727,589,466
+3,662,693
+-27%
+Chau Philomene One
+Vicente Lamónaca
+2,704,700,924
+1,800,100
+16%
+Wendy One
+Alejandro Inler
+2,701,647,590
+1,572,087
+-13%
+Euphoria Script
+Sabrina Mariela Lopez
+2,696,620,494
+3,831,512
+-7%
+Esteban
+Angélica Díaz
+2,675,592,914
+1,895,162
+6%
+Germania One
+John Vargas Beltrán
+2,651,280,675
+4,605,178
+-2%
+Recursive
+Arrow Type
+Stephen Nixon
+2,642,828,546
+5,300,076
+6%
+Anuphan
+Cadson Demak
+2,605,491,229
+17,719,636
+-4%
+Kiwi Maru
+Hiroki-Chan
+2,591,101,983
+11,083,829
+-5%
+Voces
+Ana Paula Megda
+Pablo Ugerman
+2,579,406,922
+1,410,112
+-13%
+Caladea
+HT Fonts
+Carolina Giovagnoli
+Andrés Torresi
+2,576,812,805
+7,345,930
+-21%
+Shippori Mincho B1
+FONTDASU
+2,571,431,371
+32,581,788
+12%
+NTR
+Purushoth Kumar Guttula
+2,570,787,927
+2,358,331
+-4%
+Monsieur La Doulaise
+Sudtipos
+2,563,522,960
+6,940,529
+-7%
+Alike Angular
+Sveta Sebyakina
+Cyreal
+2,554,631,390
+2,487,527
+-3%
+Numans
+Jovanny Lemonad
+2,508,762,400
+3,945,352
+1%
+Codystar
+Neapolitan
+2,492,879,005
+2,421,133
+13%
+Caprasimo
+The DocRepair Project
+Phaedra Charles
+Flavia Zimbardi
+2,489,373,002
+16,198,579
+20%
+Henny Penny
+Brownfox
+2,489,307,917
+2,370,616
+-17%
+Battambang
+Danh Hong
+2,484,582,327
+4,347,840
+-8%
+Angkor
+Danh Hong
+2,483,499,118
+27,616,315
+51%
+Akshar
+Tall Chai
+2,478,385,312
+13,981,849
+21%
+Iceland
+Cyreal
+2,476,439,595
+5,392,399
+-15%
+LINE Seed JP
+LY Corporation
+RixFont
+Fontworks
+2,461,235,982
+82,176,106
+-15%
+Delius Swash Caps
+Natalia Raices
+2,422,824,647
+2,111,826
+9%
+Cormorant Upright
+Christian Thalmann
+2,418,752,422
+6,285,940
+-3%
+Vesper Libre
+Mota Italic
+2,412,554,782
+3,174,266
+12%
+Averia Sans Libre
+Dan Sayers
+2,407,369,094
+2,436,984
+-5%
+Maiden Orange
+Astigmatic
+2,400,268,613
+1,172,867
+-12%
+Artifika
+Cyreal
+2,399,039,996
+1,688,628
+-11%
+Irish Grover
+Sideshow
+2,363,955,314
+5,528,278
+10%
+Rakkas
+Zeynep Akay
+2,361,654,410
+7,295,557
+28%
+Antic Didone
+Santiago Orozco
+2,360,195,953
+9,140,418
+-25%
+ZCOOL XiaoWei
+Li Dawei
+2,354,584,248
+8,705,288
+-16%
+Bungee Shade
+David Jonathan Ross
+2,349,784,931
+4,355,312
+-6%
+Aguafina Script
+Sudtipos
+2,349,723,034
+4,126,204
+-11%
+Spectral SC
+Production Type
+2,348,944,236
+4,602,433
+9%
+Baloo Da 2
+Ek Type
+2,339,846,215
+13,423,315
+-21%
+Cantora One
+Impallari Type
+2,336,228,307
+1,020,500
+8%
+Faster One
+Eduardo Tunni
+2,317,716,426
+8,227,280
+29%
+Ibarra Real Nova
+José María Ribagorda
+Octavio Pardo
+2,311,525,587
+6,681,029
+-11%
+Manjari
+Santhosh Thottingal
+2,310,422,630
+9,528,294
+87%
+Spirax
+Brenda Gallo
+2,304,907,234
+1,503,837
+6%
+Carrois Gothic SC
+Carrois Apostrophe
+2,293,822,034
+1,188,465
+5%
+Kite One
+Eduardo Tunni
+2,292,005,107
+768,083
+-6%
+Bilbo Swash Caps
+TypeSETit
+2,289,788,937
+3,133,075
+-7%
+Sofia Sans Extra Condensed
+Lettersoup
+Botio Nikoltchev
+Ani Petrova
+2,283,989,673
+25,948,345
+12%
+Fresca
+Fontstage
+2,256,309,681
+1,548,699
+-61%
+Encode Sans Semi Condensed
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+2,255,816,404
+4,039,728
+15%
+Gafata
+Lautaro Hourcade
+2,253,021,751
+2,075,777
+-13%
+Delius Unicase
+Natalia Raices
+2,251,082,134
+1,436,573
+-9%
+Vibur
+Johan Kallas
+2,248,810,362
+3,301,711
+-20%
+Zen Kaku Gothic Antique
+Yoshimichi Ohira
+2,237,741,046
+20,973,978
+-1%
+Baloo Chettan 2
+Ek Type
+2,225,611,320
+3,270,349
+8%
+Hepta Slab
+Mike LaGattuta
+2,192,113,225
+8,176,117
+-21%
+Wix Madefor Text
+Dalton Maag
+2,186,238,007
+16,212,550
+6%
+Sunshiney
+Sideshow
+2,185,974,778
+1,724,356
+12%
+Encode Sans Expanded
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+2,177,187,799
+4,725,525
+-14%
+Rationale
+Cyreal
+2,166,586,574
+1,413,477
+-3%
+Sancreek
+Vernon Adams
+2,132,075,409
+2,392,760
+5%
+Englebert
+Astigmatic
+2,125,768,289
+1,221,256
+-32%
+Fahkwang
+Cadson Demak
+2,118,810,294
+16,403,890
+34%
+Ledger
+Denis Masharov
+2,111,436,821
+3,590,505
+-29%
+Emilys Candy
+Neapolitan
+2,104,967,885
+1,838,087
+-7%
+Arya
+Eduardo Tunni
+2,058,679,468
+3,230,451
+55%
+Kaisei Decol
+Font-Kai
+2,055,973,493
+18,235,868
+7%
+Harmattan
+SIL International
+2,054,575,793
+2,897,560
+75%
+Besley
+Owen Earl
+2,053,539,543
+22,226,301
+7%
+Amarante
+Karolina Lach
+2,051,151,625
+4,153,384
+-3%
+Fenix
+Fernando Díaz
+2,045,330,373
+2,746,686
+-13%
+Allison
+Robert Leuschke
+2,007,996,591
+9,510,371
+12%
+Life Savers
+Impallari Type
+1,998,005,729
+2,320,451
+-14%
+Mirza
+KB Studio
+1,990,789,444
+2,291,929
+20%
+Brygada 1918
+Capitalics
+Mateusz Machalski
+Borys Kosmynka
+Ania Wieluńska
+Przemysław Hoffer
+1,989,967,061
+9,241,674
+9%
+Aref Ruqaa
+Abdullah Aref
+Khaled Hosny
+Hermann Zapf
+1,987,576,206
+10,404,109
+2%
+Galada
+Black Foundry
+1,985,291,224
+4,160,818
+23%
+Baloo Paaji 2
+Ek Type
+1,982,533,956
+2,688,692
+1%
+Nova Round
+Wojciech Kalinowski
+1,982,475,442
+2,112,965
+18%
+Tomorrow
+Tony de Marco
+Monica Rizzolli
+1,968,378,780
+12,463,152
+3%
+Thasadith
+Cadson Demak
+1,963,472,469
+2,746,760
+-13%
+MedievalSharp
+Wojciech Kalinowski
+1,962,426,966
+4,135,792
+-25%
+Ms Madi
+Robert Leuschke
+1,953,998,898
+18,105,812
+-3%
+Sail
+Miguel Hernandez
+1,952,680,878
+3,368,678
+65%
+Dongle
+Yanghee Ryu
+1,930,287,694
+15,120,994
+-21%
+Sedgwick Ave
+Pedro Vergani
+Kevin Burke
+1,908,272,402
+2,029,930
+-3%
+B612
+PolarSys
+Nicolas Chauveau
+Thomas Paillot
+Jonathan Favre-Lamarine
+Jean-Luc Vinot
+1,907,270,614
+6,844,540
+15%
+Baloo Tamma 2
+Ek Type
+1,899,555,381
+4,313,875
+-21%
+Cherry Swash
+Nataliya Kasatkina
+1,889,691,309
+2,133,172
+21%
+B612 Mono
+Nicolas Chauveau
+Thomas Paillot
+Jonathan Favre-Lamarine
+Jean-Luc Vinot
+1,888,418,861
+7,837,163
+6%
+Della Respira
+Nathan Willis
+1,885,187,435
+3,922,087
+-2%
+Grenze Gotisch
+Omnibus-Type
+1,883,573,521
+27,342,691
+284%
+Inria Sans
+Grégori Vincens
+Jérémie Hornus
+1,859,560,335
+7,329,280
+3%
+Ranchers
+Impallari Type
+1,848,637,662
+2,433,613
+-7%
+MuseoModerno
+Omnibus-Type
+1,844,484,130
+11,102,941
+13%
+Potta One
+Font Zone 108
+1,837,006,316
+14,120,549
+6%
+Ma Shan Zheng
+Ma ShanZheng
+1,833,017,638
+14,742,114
+3%
+Almendra
+Ana Sanfelippo
+1,822,482,856
+4,664,689
+27%
+Timmana
+Appaji Ambarisha Darbha
+1,801,742,748
+2,281,183
+-44%
+Redressed
+Astigmatic
+1,797,338,422
+2,206,666
+-2%
+M PLUS 2
+Coji Morishita
+1,795,619,473
+14,242,937
+0%
+Dynalight
+Astigmatic
+1,794,245,535
+2,788,572
+-9%
+Sarpanch
+Indian Type Foundry
+1,793,257,399
+2,978,758
+-12%
+Mansalva
+Carolina Short
+1,788,844,632
+4,236,135
+-6%
+Medula One
+LatinoType
+1,786,120,464
+2,062,826
+-4%
+Asul
+Mariela Monsalve
+1,783,430,837
+7,260,265
+-28%
+Turret Road
+Dale Sattler
+1,758,314,276
+5,067,956
+6%
+League Script
+Haley Fiege
+1,754,438,286
+2,382,029
+10%
+Engagement
+Astigmatic
+1,749,429,161
+1,310,380
+-6%
+Flamenco
+LatinoType
+1,749,330,738
+951,226
+-5%
+Hachi Maru Pop
+Nonty
+1,731,909,059
+14,716,460
+12%
+Tulpen One
+Naima Ben Ayed
+1,727,213,495
+581,529
+0%
+IM Fell French Canon
+Igino Marini
+1,724,800,083
+1,480,911
+0%
+Elsie
+Alejandro Inler
+1,711,283,161
+2,867,732
+1%
+Khmer
+Danh Hong
+1,708,440,573
+1,667,920
+-9%
+Gugi
+TAE System & Typefaces Co.
+1,692,842,215
+2,142,489
+6%
+Noto Serif Devanagari
+Google
+1,686,608,652
+10,552,244
+-16%
+Inknut Antiqua
+Claus Eggers Sørensen
+1,681,982,928
+5,519,836
+-23%
+Odibee Sans
+James Barnard
+1,675,014,335
+1,713,000
+-11%
+Wix Madefor Display
+Dalton Maag
+1,670,716,521
+20,590,440
+1%
+Major Mono Display
+Emre Parlak
+1,656,487,864
+4,077,424
+19%
+Baloo Thambi 2
+Ek Type
+1,655,456,054
+5,590,953
+-9%
+Simonetta
+Brownfox
+1,648,254,555
+1,011,144
+40%
+Montaga
+Alejandra Rodriguez
+1,633,890,214
+2,142,982
+24%
+Trade Winds
+Sideshow
+1,633,411,851
+6,665,375
+19%
+Klee One
+Fontworks Inc.
+1,629,875,883
+18,351,210
+125%
+IM Fell DW Pica SC
+Igino Marini
+1,626,620,836
+1,082,039
+19%
+Swanky and Moo Moo
+Kimberly Geswein
+1,620,573,869
+1,396,067
+-3%
+Vollkorn SC
+Friedrich Althausen
+1,616,746,497
+3,219,426
+26%
+Aboreto
+Dominik Jáger
+1,611,565,933
+14,496,957
+1%
+Afacad
+Kristian Möller
+Dicotype
+1,585,170,649
+18,951,323
+-10%
+Dorsa
+Santiago Orozco
+1,582,654,024
+1,580,369
+-39%
+IBM Plex Sans KR
+Mike Abbink
+Bold Monday
+1,580,450,792
+21,583,003
+48%
+Inria Serif
+Grégori Vincens
+Jérémie Hornus
+1,576,573,959
+12,236,859
+-4%
+Lexend Exa
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+1,569,296,171
+8,924,840
+-4%
+Modak
+Ek Type
+1,568,118,546
+4,027,701
+41%
+KoHo
+Cadson Demak
+1,565,619,948
+6,495,503
+1%
+Atma
+Black Foundry
+1,544,586,062
+4,958,729
+5%
+Spline Sans
+Eben Sorkin
+Mirko Velimirović
+1,532,685,222
+12,894,424
+1%
+Tenali Ramakrishna
+Appaji Ambarisha Darbha
+1,526,434,158
+3,207,385
+23%
+Mona Sans
+Tobias Bjerrome Ahlin
+Github
+Degarism Studio
+Sebastian Carewe
+1,522,347,509
+27,552,869
+20%
+Original Surfer
+Astigmatic
+1,521,494,692
+2,922,221
+-1%
+Belanosima
+The DocRepair Project
+Santiago Orozco
+1,521,105,688
+13,989,422
+4%
+Jomhuria
+KB Studio
+1,518,870,616
+2,955,641
+-6%
+Material Symbols
+UNKNOWN
+1,511,395,973
+16,613,800
+15%
+Oooh Baby
+Robert Leuschke
+1,506,980,693
+10,302,224
+-7%
+Sumana
+Cyreal
+1,502,733,900
+2,613,869
+65%
+Gloock
+Duarte Pinto
+1,499,996,279
+23,922,552
+23%
+Croissant One
+Eduardo Tunni
+1,495,108,468
+4,269,656
+14%
+RocknRoll One
+Fontworks Inc.
+1,494,663,008
+5,896,528
+-7%
+Goblin One
+Riccardo De Franceschi
+1,492,051,636
+1,835,358
+-13%
+Azeret Mono
+Displaay
+Martin Vácha
+1,487,336,951
+17,337,228
+20%
+Condiment
+Sudtipos
+1,486,337,910
+809,483
+26%
+Glory
+Robert Leuschke
+1,484,521,596
+9,326,869
+3%
+Bellota Text
+Kemie Guaida
+1,484,471,423
+3,921,294
+4%
+Pathway Extreme
+Eduardo Tunni
+1,483,220,480
+9,980,617
+-8%
+Anek Latin
+Ek Type
+1,482,223,309
+23,289,834
+25%
+Reddit Sans
+Stephen Hutchings
+OrangeRed
+1,473,672,451
+16,889,055
+0%
+UnifrakturCook
+j. 'mach' wust
+1,473,293,918
+4,051,796
+7%
+Lexend Zetta
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+1,471,431,761
+24,207,041
+-2%
+Coiny
+Marcelo Magalhães
+1,468,736,289
+3,446,132
+3%
+Farro
+Grayscale
+1,465,829,603
+4,093,424
+-12%
+Overlock SC
+Dario Manuel Muhafara
+1,463,087,004
+1,687,894
+-6%
+Style Script
+Robert Leuschke
+1,460,792,923
+8,731,490
+6%
+Kavoon
+Viktoriya Grabowska
+1,457,201,772
+2,290,451
+9%
+Familjen Grotesk
+Familjen STHLM AB
+1,455,648,100
+17,655,607
+24%
+Noto Sans Sinhala
+Google
+1,454,591,118
+15,417,880
+13%
+Supermercado One
+James Grieshaber
+1,452,473,521
+3,170,934
+-11%
+Tektur
+Adam Jagosz
+1,451,143,766
+22,365,889
+1%
+Encode Sans Semi Expanded
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+1,440,928,982
+3,255,340
+14%
+IM Fell French Canon SC
+Igino Marini
+1,434,181,705
+863,445
+3%
+ZCOOL QingKe HuangYou
+Zheng Qingke
+1,429,294,949
+5,689,665
+-13%
+Rosarivo
+Pablo Ugerman
+1,428,946,677
+3,382,625
+-4%
+DotGothic16
+Fontworks Inc.
+1,425,346,776
+13,365,715
+1%
+Hi Melody
+YoonDesign Inc
+1,413,946,139
+5,191,855
+0%
+Young Serif
+Bastien Sozeau
+1,413,915,570
+20,958,943
+21%
+Bigshot One
+Gesine Todt
+1,406,703,381
+2,053,002
+-2%
+Tillana
+Indian Type Foundry
+1,403,106,042
+1,483,367
+-17%
+Gowun Batang
+Yanghee Ryu
+1,397,980,711
+16,185,930
+10%
+IM Fell Great Primer
+Igino Marini
+1,393,585,081
+1,526,693
+-36%
+Mukta Mahee
+Ek Type
+1,388,217,876
+4,134,761
+-14%
+Libre Caslon Display
+Impallari Type
+1,380,178,785
+41,461,505
+22%
+Red Rose
+Jaikishan Patel
+1,376,334,528
+5,006,340
+6%
+Mystery Quest
+Sideshow
+1,366,667,715
+1,443,975
+0%
+Miltonian Tattoo
+Impallari Type
+1,360,983,743
+580,873
+-13%
+Port Lligat Sans
+Tipo
+1,359,904,282
+1,247,443
+11%
+Sansita Swashed
+Omnibus-Type
+1,358,777,485
+5,324,190
+30%
+BIZ UDGothic
+Type Bank Co.
+Morisawa Inc.
+1,350,112,126
+13,255,618
+4%
+Murecho
+Neil Summerour
+1,344,596,235
+15,150,542
+14%
+Habibi
+Magnus Gaarde
+1,341,326,653
+1,964,522
+-16%
+Uncial Antiqua
+Astigmatic
+1,331,930,104
+3,056,167
+14%
+Gantari
+Lafontype
+1,327,443,990
+20,038,058
+10%
+Bilbo
+Robert Leuschke
+1,325,394,014
+872,609
+-24%
+Monofett
+Vernon Adams
+1,324,008,343
+1,620,075
+-21%
+Hahmlet
+Hypertype
+1,323,404,226
+8,243,213
+29%
+Stalemate
+Astigmatic
+1,322,631,964
+1,303,525
+-23%
+Sarina
+James Grieshaber
+1,321,785,732
+3,994,013
+64%
+Yusei Magic
+Tanukizamurai
+1,320,126,960
+8,592,595
+4%
+Bubbler One
+Brenda Gallo
+1,317,920,433
+1,057,186
+-68%
+Londrina Outline
+Marcelo Magalhães
+1,311,964,095
+1,282,889
+-5%
+Junge
+Cyreal
+1,308,910,827
+1,353,737
+-17%
+Peralta
+Astigmatic
+1,307,827,940
+2,764,836
+-6%
+Katibeh
+KB Studio
+1,307,126,792
+1,254,704
+11%
+Nosifer
+Typomondo
+1,299,427,613
+1,993,990
+6%
+Nokora
+Danh Hong
+1,299,142,816
+3,748,634
+-16%
+Buda
+Adèle Antignac
+1,296,700,312
+614,015
+11%
+Cormorant Unicase
+Christian Thalmann
+1,293,265,828
+6,694,014
+25%
+Host Grotesk
+Element Type
+Doğukan Karapınar
+İbrahim Kaçtıoğlu
+1,293,125,771
+38,488,006
+1%
+Libre Barcode 128
+Lasse Fister
+1,287,903,168
+8,863,080
+11%
+Noto Sans Kannada
+Google
+1,284,894,309
+13,827,380
+14%
+Lovers Quarrel
+Robert Leuschke
+1,283,990,112
+1,423,503
+-6%
+Sonsie One
+Riccardo De Franceschi
+1,268,649,925
+889,764
+0%
+Mochiy Pop One
+FONTDASU
+1,258,069,248
+11,996,815
+26%
+Tilt Warp
+Andy Clymer
+1,256,681,831
+11,765,673
+19%
+Kodchasan
+Cadson Demak
+1,251,459,791
+5,675,939
+4%
+Anek Devanagari
+Ek Type
+1,249,934,264
+8,164,857
+9%
+Yuji Mai
+Kinuta Font Factory
+1,246,548,807
+11,889,577
+12%
+Donegal One
+Gary Lonergan
+1,241,038,997
+746,136
+-9%
+Vampiro One
+Riccardo De Franceschi
+1,240,779,871
+618,170
+4%
+Ribeye
+Astigmatic
+1,237,112,102
+2,094,187
+-9%
+Paprika
+Eduardo Tunni
+1,236,291,721
+984,716
+1%
+Nova Flat
+Wojciech Kalinowski
+1,235,527,101
+1,252,560
+-10%
+Scope One
+Dalton Maag
+1,234,406,301
+3,193,039
+-7%
+Libre Barcode 39 Text
+Lasse Fister
+1,234,325,868
+6,124,957
+-4%
+REM
+Octavio Pardo
+1,233,631,838
+14,353,018
+43%
+Ruluko
+Ana Sanfelippo
+Angélica Díaz
+Meme Hernández
+1,229,654,648
+793,775
+-12%
+Milonga
+Impallari Type
+1,225,948,843
+1,240,948
+12%
+Anek Bangla
+Ek Type
+1,224,552,264
+24,080,234
+38%
+Trykker
+Magnus Gaarde
+1,212,658,697
+610,662
+-17%
+IM Fell Great Primer SC
+Igino Marini
+1,209,186,486
+823,849
+24%
+Pavanam
+Tharique Azeez
+1,206,271,105
+1,622,837
+7%
+Stoke
+Nicole Fally
+1,202,961,273
+1,337,065
+36%
+Nova Slim
+Wojciech Kalinowski
+1,188,135,334
+864,702
+-1%
+Rubik Moonrocks
+NaN
+Luke Prowse
+1,177,515,167
+1,309,393
+-30%
+Notable
+Eli Block
+Hana Tanimura
+Noemie Le Coz
+1,171,985,678
+1,160,037
+-24%
+Miniver
+Open Window
+1,171,369,112
+1,876,606
+18%
+Barriecito
+Omnibus-Type
+1,166,900,305
+10,892,800
+-8%
+Chivo Mono
+Omnibus-Type
+1,166,187,374
+13,132,276
+18%
+Anton SC
+Vernon Adams
+1,165,629,266
+7,382,097
+11%
+Poor Story
+Yoon Design
+1,161,308,948
+2,481,418
+-53%
+Sofia Sans Semi Condensed
+Lettersoup
+Botio Nikoltchev
+Ani Petrova
+1,153,883,460
+10,613,366
+12%
+Cagliostro
+MADType
+1,149,078,391
+999,300
+-21%
+Noto Sans Georgian
+Google
+1,141,751,263
+19,382,627
+7%
+Dokdo
+FONTRIX
+1,139,940,102
+1,904,266
+-10%
+Piedra
+Sudtipos
+1,139,692,861
+721,523
+1%
+Chicle
+Sudtipos
+1,139,450,145
+2,116,147
+-15%
+Iceberg
+Cyreal
+1,135,089,947
+1,809,923
+-11%
+Solway
+Mariya Lish
+The Northern Block
+1,134,072,508
+2,828,127
+-29%
+Griffy
+Neapolitan
+1,129,216,298
+1,036,481
+-9%
+Snippet
+Gesine Todt
+1,115,974,866
+533,866
+-9%
+Bayon
+Danh Hong
+1,113,455,357
+6,312,023
+-12%
+Noto Emoji
+Google
+1,111,368,348
+7,701,479
+-11%
+Gaegu
+JIKJI SOFT
+1,107,391,775
+9,245,565
+10%
+Modern Antiqua
+Wojciech Kalinowski
+1,103,683,529
+1,400,189
+-8%
+Ruthie
+Robert Leuschke
+1,102,792,841
+1,245,183
+-8%
+Text Me One
+Julia Petretta
+1,096,926,214
+968,311
+-15%
+Montagu Slab
+Florian Karsten
+1,092,708,428
+7,523,747
+-21%
+Funnel Sans
+NORD ID
+Kristian Möller
+1,085,783,609
+26,949,468
+6%
+Linden Hill
+Barry Schwartz
+1,083,259,318
+1,173,743
+-2%
+Caesar Dressing
+Open Window
+1,081,836,941
+2,325,117
+-8%
+Anek Malayalam
+Ek Type
+1,080,107,831
+2,833,328
+1%
+Ephesis
+Robert Leuschke
+1,078,486,369
+6,189,689
+3%
+Rampart One
+Fontworks Inc.
+1,077,427,734
+16,577,307
+25%
+Noto Sans Gujarati
+Google
+1,068,630,297
+15,809,336
+5%
+Inika
+Constanza Artigas
+1,049,435,590
+1,152,215
+-3%
+Meera Inimai
+SMC
+1,048,193,995
+721,551
+-9%
+Dekko
+Sorkin Type
+1,046,726,787
+1,021,698
+-42%
+Atkinson Hyperlegible Next
+Braille Institute
+Applied Design Works
+Elliott Scott
+Megan Eiswerth
+Letters From Sweden
+1,040,376,510
+29,682,940
+14%
+Stint Ultra Expanded
+Astigmatic
+1,039,803,683
+1,074,865
+-7%
+Zen Antique
+Yoshimichi Ohira
+1,035,368,055
+8,457,952
+10%
+IM Fell Double Pica SC
+Igino Marini
+1,034,561,279
+803,014
+-4%
+Ubuntu Sans
+Dalton Maag
+1,024,619,797
+9,603,015
+-24%
+New Rocker
+Impallari Type
+1,015,844,127
+3,164,730
+-3%
+Smythe
+Vernon Adams
+1,012,267,716
+704,777
+0%
+Noto Sans Myanmar
+Google
+996,056,642
+58,301,736
+135%
+Fustat
+Mohamed Gaber
+Laura Garcia Mut
+Khaled Hosny
+994,191,364
+13,170,952
+-5%
+Syne Mono
+Bonjour Monde
+Lucas Descroix
+993,926,033
+4,806,822
+7%
+Baloo Bhai 2
+Ek Type
+983,455,349
+13,052,625
+-2%
+Akronim
+Grzegorz Klimczewski
+983,215,403
+1,327,467
+-5%
+Mogra
+Lipi Raval
+981,751,178
+2,324,369
+132%
+Mina
+Suman Bhandary
+Natanael Gama
+Mooniak
+978,056,513
+2,783,514
+18%
+Gamja Flower
+YoonDesign Inc
+976,854,580
+3,112,603
+18%
+Kufam
+Original Type
+Wael Morcos
+Artur Schmal
+970,723,153
+3,618,451
+11%
+Libre Barcode 39 Extended Text
+Lasse Fister
+970,248,335
+4,633,337
+207%
+Averia Gruesa Libre
+Dan Sayers
+968,544,850
+781,005
+27%
+Qwitcher Grypen
+Robert Leuschke
+958,110,684
+7,208,928
+-7%
+Hurricane
+Robert Leuschke
+957,804,102
+6,254,789
+-12%
+Moul
+Danh Hong
+956,793,272
+2,293,504
+6%
+ZCOOL KuaiLe
+Liu Bingke
+Yang Kang
+Wu Shaojie
+953,888,210
+11,719,857
+5%
+Freehand
+Danh Hong
+945,734,636
+3,569,358
+-30%
+Fragment Mono
+Wei Huang
+URW Design Studio
+940,345,959
+12,565,509
+-10%
+Kenia
+Julia Petretta
+938,927,375
+2,273,834
+-5%
+Meie Script
+Johan Kallas
+Mihkel Virkus
+938,227,520
+2,586,121
+-4%
+Galdeano
+Dario Manuel Muhafara
+933,363,311
+594,092
+-5%
+Zilla Slab Highlight
+Typotheque
+932,606,912
+1,540,327
+0%
+Vina Sans
+Nguyen Type
+932,022,421
+10,279,892
+-8%
+Parkinsans
+Red Stone
+930,689,246
+16,642,791
+12%
+Shantell Sans
+Shantell Martin
+Arrow Type
+Anya Danilova
+930,078,856
+11,213,733
+-14%
+Bona Nova SC
+Capitalics
+Mateusz Machalski
+Andrzej Heidrich
+927,638,316
+7,899,209
+1%
+Pixelify Sans
+Stefie Justprince
+925,077,028
+24,537,238
+26%
+Rum Raisin
+Astigmatic
+923,595,484
+1,134,228
+-3%
+Gotu
+Ek Type
+922,527,784
+4,795,558
+22%
+Carlito
+Łukasz Dziedzic
+921,687,377
+21,325,319
+-13%
+Oldenburg
+Nicole Fally
+921,212,678
+359,107
+-10%
+Wellfleet
+Riccardo De Franceschi
+918,387,267
+662,030
+-30%
+Agbalumo
+Raphael Alẹ́gbẹ́lẹ́yẹ̀
+Sorkin Type
+Eben Sorkin
+917,059,610
+5,954,318
+-16%
+Nerko One
+Nermin Kahrimanovic
+914,928,441
+1,156,492
+-1%
+Ranga
+TipTopTyp
+914,706,295
+497,767
+-4%
+Radio Canada Big
+Étienne Aubert Bonn
+911,867,902
+28,457,181
+-7%
+Smokum
+Astigmatic
+910,842,607
+943,698
+-9%
+Asset
+Riccardo De Franceschi
+Eben Sorkin
+907,894,047
+930,522
+-3%
+Hina Mincho
+Satsuyako
+907,369,629
+7,927,174
+5%
+Macondo Swash Caps
+John Vargas Beltrán
+903,825,388
+1,631,940
+32%
+Eagle Lake
+Astigmatic
+902,488,164
+1,933,861
+-3%
+Galindo
+Astigmatic
+901,268,013
+1,279,412
+-5%
+Jolly Lodger
+Font Diner
+900,203,296
+1,954,758
+28%
+Manuale
+Omnibus-Type
+898,341,060
+1,324,142
+-3%
+Offside
+Eduardo Tunni
+898,337,044
+743,869
+-19%
+Suwannaphum
+Danh Hong
+894,041,028
+1,289,191
+-5%
+Zen Kurenaido
+Yoshimichi Ohira
+893,505,524
+6,070,050
+12%
+BIZ UDPMincho
+Type Bank Co.
+Morisawa Inc.
+893,340,990
+8,246,696
+2%
+Ramaraja
+Appaji Ambarisha Darbha
+890,578,548
+1,072,071
+9%
+Astloch
+Dan Rhatigan
+889,772,587
+643,165
+5%
+Atomic Age
+James Grieshaber
+883,834,156
+3,084,610
+23%
+Tiro Bangla
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Neelakash Kshetrimayum
+882,796,640
+10,733,288
+-4%
+Song Myung
+JIKJI
+877,732,213
+4,538,960
+21%
+Charmonman
+Cadson Demak
+873,797,171
+3,165,119
+14%
+Protest Revolution
+Octavio Pardo
+870,725,291
+3,779,907
+36%
+Revalia
+Johan Kallas
+Mihkel Virkus
+870,717,308
+310,256
+8%
+Sree Krushnadevaraya
+Purushoth Kumar Guttula
+866,340,038
+1,562,523
+8%
+Whisper
+Robert Leuschke
+862,682,779
+7,652,734
+166%
+Sura
+Carolina Giovagnoli
+860,503,755
+1,178,005
+-24%
+ADLaM Display
+Mark Jamra
+Neil Patel
+Andrew Footit
+859,300,354
+8,150,089
+2%
+Hanalei Fill
+Astigmatic
+854,135,789
+332,011
+6%
+Lexend Peta
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+854,005,420
+6,412,541
+25%
+Reggae One
+Fontworks Inc.
+853,934,447
+3,728,598
+20%
+Metal Mania
+Open Window
+848,324,736
+29,599,686
+12%
+Red Hat Mono
+MCKL
+845,356,059
+9,892,004
+-6%
+Bungee Spice
+David Jonathan Ross
+845,246,992
+1,259,971
+4%
+Monomaniac One
+Maniackers Design
+843,622,037
+6,310,497
+-22%
+Margarine
+Astigmatic
+834,204,333
+1,665,586
+-1%
+Asar
+Sorkin Type
+833,388,029
+1,812,147
+-9%
+Gorditas
+Gustavo Dipre
+832,936,686
+956,607
+-3%
+Poetsen One
+Rodrigo Fuenzalida
+Pablo Impallari
+830,706,874
+4,638,009
+4%
+Zen Dots
+Yoshimichi Ohira
+828,667,411
+5,207,083
+2%
+Noto Sans Meetei Mayek
+Google
+828,113,728
+10,231,629
+-6%
+Afacad Flux
+Kristian Möller
+Dicotype
+825,153,379
+12,533,632
+-35%
+Charis SIL
+SIL International
+820,512,320
+13,235,397
+778%
+Autour One
+Sorkin Type
+803,771,676
+1,006,762
+-27%
+Orelega One
+Haruki Wakamatsu
+798,505,490
+3,787,470
+10%
+Baloo Tammudu 2
+Ek Type
+794,167,944
+2,280,499
+-4%
+Kaisei Opti
+Font-Kai
+793,877,999
+4,501,092
+-16%
+Bokor
+Danh Hong
+788,576,661
+2,529,217
+59%
+Nova Oval
+Wojciech Kalinowski
+788,466,473
+894,911
+0%
+Noto Sans Oriya
+Google
+776,726,108
+8,622,024
+4%
+Nova Script
+Wojciech Kalinowski
+775,645,463
+485,809
+-2%
+Glass Antiqua
+Denis Masharov
+774,948,448
+774,229
+-5%
+Bellota
+Kemie Guaida
+773,015,082
+2,034,891
+-20%
+Tiro Devanagari Hindi
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Paul Hanslow
+772,564,682
+21,858,154
+12%
+Keania One
+Julia Petretta
+771,660,658
+870,986
+44%
+Gayathri
+SMC
+Binoy Dominic
+771,561,031
+3,797,313
+85%
+Funnel Display
+NORD ID
+Kristian Möller
+766,554,432
+20,440,354
+-2%
+Corinthia
+Robert Leuschke
+766,079,633
+30,520,551
+12%
+Gupter
+Octavio Pardo
+761,009,058
+1,377,770
+-7%
+Anybody
+Tyler Finck
+760,662,973
+9,126,343
+19%
+Birthstone
+Robert Leuschke
+758,263,267
+5,224,158
+-18%
+Gowun Dodum
+Yanghee Ryu
+757,871,378
+13,043,552
+26%
+Noto Sans Gurmukhi
+Google
+753,670,198
+11,752,597
+6%
+Farsan
+Pooja Saxena
+750,404,762
+810,431
+-14%
+Xanh Mono
+Yellow Type
+Lâm Bảo
+Duy Dao
+746,432,337
+4,152,663
+-5%
+Lancelot
+Marion Kadi
+745,652,320
+490,330
+-9%
+Flow Circular
+Dan Ross
+740,978,931
+4,560,032
+-7%
+Elsie Swash Caps
+Alejandro Inler
+739,326,926
+1,084,032
+13%
+Tilt Neon
+Andy Clymer
+739,185,878
+3,015,460
+12%
+Jacques Francois Shadow
+Cyreal
+738,311,743
+1,043,836
+14%
+Bakbak One
+Saumya Kishore
+Sanchit Sawaria
+736,989,472
+3,186,242
+-15%
+Piazzolla
+Juan Pablo del Peral
+HT Fonts
+732,602,715
+5,029,456
+-3%
+Jacques Francois
+Cyreal
+725,762,031
+1,214,834
+-6%
+DynaPuff
+Toshi Omagari
+Jennifer Daniel
+725,570,059
+7,983,043
+-13%
+Sedgwick Ave Display
+Pedro Vergani
+Kevin Burke
+722,826,481
+8,268,620
+1%
+Princess Sofia
+Tart Workshop
+722,687,330
+1,246,832
+-16%
+Sulphur Point
+Dale Sattler
+722,402,145
+4,461,701
+0%
+Viaoda Libre
+Gydient
+ViệtAnh Nguyễn
+721,725,086
+2,678,106
+-17%
+GFS Neohellenic
+Greek Font Society
+719,919,176
+463,962
+26%
+Gluten
+Tyler Finck
+ETC
+716,913,252
+4,279,615
+-12%
+Noto Serif Thai
+Google
+715,448,257
+5,917,163
+1%
+Ribeye Marrow
+Astigmatic
+710,891,839
+503,551
+25%
+Baloo Bhaina 2
+Ek Type
+709,317,257
+2,067,969
+-13%
+Joti One
+Eduardo Tunni
+707,748,290
+1,063,237
+28%
+Playpen Sans
+TypeTogether
+Laura Meseguer
+Veronika Burian
+José Scaglione
+Kostas Bartsokas
+Vera Evstafieva
+Tom Grace
+Yorlmar Campos
+707,740,982
+10,162,311
+-28%
+Kalnia
+Frida Medrano
+706,395,778
+3,098,348
+-7%
+Noto Sans Armenian
+Google
+706,390,277
+7,605,917
+0%
+WindSong
+Robert Leuschke
+703,688,162
+2,994,659
+-16%
+Underdog
+Sergey Steblina
+Jovanny Lemonad
+702,461,940
+733,266
+12%
+Trochut
+Andreu Balius
+701,028,381
+303,296
+9%
+Agdasima
+The DocRepair Project
+Patric King
+700,999,981
+2,135,192
+-4%
+Grape Nuts
+Robert Leuschke
+697,300,649
+2,844,395
+25%
+Miltonian
+Impallari Type
+693,394,348
+830,806
+-27%
+Sevillana
+Brownfox
+689,304,546
+6,455,413
+73%
+IBM Plex Sans Hebrew
+Mike Abbink
+Bold Monday
+688,304,888
+8,037,963
+19%
+Nova Cut
+Wojciech Kalinowski
+686,901,605
+532,354
+-7%
+Kantumruy Pro
+Tep Sovichet
+Wei Huang
+682,065,937
+9,363,710
+-7%
+Rhodium Libre
+James Puckett
+678,919,952
+326,373
+-16%
+Marko One
+Cyreal
+675,477,138
+898,436
+-4%
+Geostar Fill
+Joe Prince
+675,442,008
+1,544,615
+-6%
+Fascinate Inline
+Astigmatic
+671,373,704
+1,172,427
+11%
+Sofadi One
+Botjo Nikoltchev
+670,961,560
+446,102
+9%
+Ewert
+Johan Kallas
+Mihkel Virkus
+670,935,457
+802,026
+0%
+Scheherazade New
+SIL International
+668,517,383
+5,427,410
+31%
+Londrina Shadow
+Marcelo Magalhães
+667,928,296
+991,000
+-42%
+Barrio
+Omnibus-Type
+667,776,618
+1,214,004
+3%
+AR One Sans
+Niteesh Yadav
+665,056,624
+7,900,792
+-7%
+Content
+Danh Hong
+661,510,174
+1,204,250
+46%
+Molle
+Elena Albertoni
+654,353,127
+608,752
+11%
+Martian Mono
+Roman Shamin
+Evil Martians
+647,916,781
+15,507,381
+40%
+Jersey 25
+Sarah Cadigan-Fried
+645,861,108
+12,880,114
+-2%
+Sirin Stencil
+Cyreal
+641,607,186
+609,499
+-14%
+Zen Antique Soft
+Yoshimichi Ohira
+633,741,526
+3,841,471
+-14%
+Seymour One
+Vernon Adams
+632,012,486
+782,609
+-1%
+Rubik Dirt
+NaN
+Luke Prowse
+624,331,400
+3,494,708
+1%
+Kaisei Tokumin
+Font-Kai
+623,807,403
+2,694,007
+9%
+SUSE
+René Bieder
+623,296,519
+2,156,441
+8%
+Unlock
+Eduardo Tunni
+622,021,341
+2,036,726
+-29%
+Fascinate
+Astigmatic
+621,669,343
+931,961
+-2%
+Chela One
+Miguel Hernandez
+618,513,579
+860,949
+11%
+Dangrek
+Danh Hong
+614,042,736
+2,212,743
+0%
+Odor Mean Chey
+Danh Hong
+608,695,163
+889,060
+103%
+Devonshire
+Astigmatic
+607,780,207
+1,795,740
+2%
+Square Peg
+Robert Leuschke
+606,120,165
+5,004,458
+-6%
+East Sea Dokdo
+YoonDesign Inc
+605,211,321
+2,007,938
+17%
+Risque
+Astigmatic
+605,066,798
+1,702,761
+6%
+Noto Serif Malayalam
+Google
+603,895,913
+2,035,724
+12%
+Road Rage
+Robert Leuschke
+600,228,296
+2,074,842
+-25%
+Cairo Play
+Mohamed Gaber
+Accademia di Belle Arti di Urbino
+590,325,054
+1,746,809
+-48%
+Honk
+Ek Type
+590,021,724
+1,596,098
+-4%
+Big Shoulders
+Patric King
+588,524,504
+15,682,366
+13%
+Fuggles
+Robert Leuschke
+585,228,435
+2,408,022
+16%
+Cute Font
+TypoDesign Lab. Inc
+583,957,480
+1,516,427
+13%
+Passero One
+Viktoriya Grabowska
+583,777,731
+610,156
+27%
+Stylish
+AsiaSoft Inc
+582,511,438
+1,340,939
+0%
+Snowburst One
+Annet Stirling
+582,005,963
+331,027
+-1%
+Imbue
+Tyler Finck
+ETC
+577,184,931
+4,148,993
+-9%
+Shippori Antique
+FONTDASU
+576,507,635
+5,127,606
+-10%
+BhuTuka Expanded One
+Erin McLaughlin
+575,450,720
+2,075,425
+26%
+Federant
+Cyreal
+572,591,624
+3,951,495
+8%
+Kumar One
+Indian Type Foundry
+570,753,021
+566,721
+-16%
+Vujahday Script
+Robert Leuschke
+568,748,612
+8,969,566
+-49%
+Beth Ellen
+Rob Jelinski
+Alyson Fraser Diaz
+566,549,329
+5,026,853
+-24%
+Varta
+Joana Correia
+Viktoriya Grabowska
+Eben Sorkin
+561,428,691
+2,119,859
+-5%
+Chathura
+Appaji Ambarisha Darbha
+560,575,319
+891,328
+18%
+Mrs Sheppards
+Sudtipos
+560,162,457
+562,155
+-14%
+Meow Script
+Robert Leuschke
+559,427,898
+5,362,104
+13%
+Plaster
+Sorkin Type
+557,748,302
+434,561
+-12%
+Fuzzy Bubbles
+Robert Leuschke
+557,473,302
+3,870,688
+-26%
+Kavivanar
+Tharique Azeez
+556,132,763
+1,457,020
+-14%
+Gemunu Libre
+Mooniak
+555,473,664
+1,510,767
+-8%
+Diplomata
+Eduardo Tunni
+554,505,065
+440,880
+-16%
+Libre Barcode 128 Text
+Lasse Fister
+551,033,116
+3,364,087
+-15%
+Abyssinica SIL
+SIL International
+549,049,663
+3,164,907
+-4%
+Lacquer
+Niki Polyocan
+Eli Block
+548,151,348
+3,950,370
+11%
+Yuji Syuku
+Kinuta Font Factory
+546,830,311
+10,786,873
+-44%
+MonteCarlo
+Robert Leuschke
+538,509,886
+5,332,199
+9%
+Kulim Park
+Dale Sattler
+536,629,683
+1,930,647
+-12%
+Licorice
+Robert Leuschke
+533,222,946
+2,596,325
+-5%
+Noto Sans Lao Looped
+Google
+531,760,984
+685,281
+-5%
+Arima
+Natanael Gama
+Joana Correia
+Rosalie Wagner
+528,142,109
+3,462,718
+-1%
+Comforter Brush
+Robert Leuschke
+526,283,754
+879,776
+7%
+Srisakdi
+Cadson Demak
+523,872,995
+1,187,889
+2%
+Yeon Sung
+Woowahan brothers
+523,321,965
+1,400,686
+12%
+Kdam Thmor Pro
+Tep Sovichet
+Hak Longdey
+523,298,240
+1,445,847
+-30%
+Almendra SC
+Ana Sanfelippo
+523,208,113
+879,265
+7%
+Felipa
+Fontstage
+519,334,570
+766,294
+-5%
+Fasthand
+Danh Hong
+Neapolitan
+518,989,164
+1,962,296
+50%
+Lakki Reddy
+Appaji Ambarisha Darbha
+518,558,577
+653,108
+-12%
+Sahitya
+Juan Pablo del Peral
+516,256,566
+603,918
+4%
+Arbutus
+Karolina Lach
+515,060,730
+1,101,854
+-63%
+Spline Sans Mono
+Eben Sorkin
+Mirko Velimirović
+512,981,652
+15,627,758
+21%
+Stick
+Fontworks Inc.
+504,496,838
+1,839,415
+-5%
+Noto Serif Georgian
+Google
+504,370,059
+4,411,859
+-3%
+Akaya Telivigala
+Vaishnavi Murthy
+Juan Luis Blanco
+502,735,425
+1,424,243
+-9%
+Train One
+Fontworks Inc.
+502,182,501
+4,073,254
+-4%
+Sometype Mono
+Ryoichi Tsunekawa
+501,277,033
+7,521,446
+-18%
+Dr Sugiyama
+Sudtipos
+500,159,070
+529,480
+5%
+Romanesco
+Astigmatic
+498,776,918
+942,114
+-27%
+Shalimar
+Robert Leuschke
+498,628,702
+1,318,925
+-49%
+Moon Dance
+Robert Leuschke
+497,723,779
+3,631,126
+7%
+Noto Serif Hebrew
+Google
+493,774,030
+2,930,304
+83%
+Bona Nova
+Capitalics
+Mateusz Machalski
+Andrzej Heidrich
+492,306,379
+3,169,367
+10%
+Mochiy Pop P One
+FONTDASU
+491,874,621
+3,259,751
+4%
+Noto Sans Math
+Google
+491,409,027
+2,658,900
+-25%
+Jim Nightshade
+Astigmatic
+488,510,837
+529,368
+25%
+Edu SA Beginner
+Tina Anderson
+Corey Anderson
+482,523,520
+580,679
+-48%
+Aubrey
+Cyreal
+482,376,944
+323,593
+6%
+Geostar
+Joe Prince
+474,378,466
+186,705
+-14%
+Diplomata SC
+Eduardo Tunni
+471,654,043
+549,072
+7%
+TikTok Sans
+Grilli Type
+Contrast Foundry
+Type Network
+471,382,546
+48,852,311
+-5%
+Madimi One
+Taurai Valerie Mtake
+Mirko Velimirović
+466,193,949
+1,418,190
+-25%
+Jomolhari
+Christopher J. Fynn
+465,972,589
+1,552,212
+8%
+Grenze
+Omnibus-Type
+465,549,537
+4,385,460
+31%
+Siemreap
+Danh Hong
+462,498,855
+2,346,384
+0%
+M PLUS 1 Code
+Coji Morishita
+461,493,135
+3,078,617
+55%
+Bigelow Rules
+Astigmatic
+461,127,373
+761,511
+-14%
+Akaya Kanadaka
+Vaishnavi Murthy
+Juan Luis Blanco
+460,138,607
+1,524,940
+-8%
+Mohave
+Gumpita Rahayu
+459,115,607
+2,577,306
+6%
+Ravi Prakash
+Appaji Ambarisha Darbha
+456,393,296
+670,356
+0%
+Noto Serif HK
+Google
+456,001,477
+3,453,016
+-16%
+Reddit Mono
+Stephen Hutchings
+OrangeRed
+451,379,792
+3,240,906
+18%
+Cherry Bomb One
+Satsuyako
+450,665,814
+4,928,121
+-19%
+Ysabeau Office
+Christian Thalmann
+448,460,942
+7,640,848
+7%
+Emblema One
+Riccardo De Franceschi
+445,059,110
+782,717
+19%
+Purple Purse
+Astigmatic
+441,727,808
+648,797
+-35%
+Special Gothic Expanded One
+Alistair McCready
+437,525,186
+10,778,386
+0%
+Delicious Handrawn
+Agung Rohmat
+437,306,414
+3,671,303
+-9%
+Noto Sans Ethiopic
+Google
+436,721,490
+9,172,610
+3%
+Black And White Picture
+AsiaSoft Inc.
+434,062,663
+355,832
+17%
+Noto Sans Warang Citi
+Google
+433,559,901
+2,536,638
+-15%
+Ysabeau SC
+Christian Thalmann
+433,155,465
+2,227,320
+11%
+Platypi
+David Sargent
+429,641,533
+10,100,197
+81%
+Anek Tamil
+Ek Type
+426,852,330
+4,866,578
+-13%
+Comic Relief
+Jeff Davis
+419,441,041
+6,307,721
+-5%
+Lexend Mega
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+418,908,232
+1,437,203
+-21%
+Zhi Mang Xing
+Wei Zhimang
+416,338,678
+2,371,217
+0%
+Girassol
+Liam Spradlin
+412,931,581
+1,129,214
+-40%
+Stick No Bills
+Mooniak
+411,510,865
+3,585,655
+0%
+Carattere
+Robert Leuschke
+408,546,111
+3,599,163
+-16%
+Cal Sans
+Mark Davis
+Cal.com Inc.
+405,046,769
+10,574,376
+7%
+Noto Sans Thai Looped
+Google
+403,953,033
+6,012,309
+19%
+Londrina Sketch
+Marcelo Magalhães
+403,335,378
+343,577
+-7%
+Flavors
+Sideshow
+402,226,613
+414,644
+-17%
+Erica One
+Miguel Hernandez
+400,341,569
+1,360,579
+-24%
+Karantina
+Rony Koch
+400,129,220
+4,713,885
+12%
+Metal
+Danh Hong
+395,746,326
+927,345
+-12%
+Zain
+Boutros Fonts
+392,640,345
+5,767,103
+7%
+Akatab
+SIL International
+389,145,462
+5,238,382
+0%
+Yomogi
+Satsuyako
+389,124,861
+3,897,676
+-15%
+Zalando Sans Expanded
+Jakob Ekelund
+KH Type
+Zalando
+386,867,117
+13,841,376
+-1%
+Butterfly Kids
+Tart Workshop
+385,829,974
+307,475
+-2%
+Rubik Doodle Shadow
+NaN
+Luke Prowse
+383,439,113
+5,418,753
+-6%
+Liu Jian Mao Cao
+Liu Zhengjiang
+Kimberly Geswein
+ZhongQi
+380,865,538
+1,434,149
+-5%
+Chilanka
+SMC
+Santhosh Thottingal
+376,007,424
+1,053,834
+2%
+Hedvig Letters Serif
+Kanon Foundry
+Alexander Örn
+Tor Weibull
+Hedvig
+374,018,307
+6,791,224
+11%
+Noto Sans Lao
+Google
+371,769,788
+9,299,228
+14%
+Noto Serif Khojki
+Google
+366,462,893
+1,625,091
+-25%
+Gentium Plus
+SIL International
+365,971,049
+1,698,991
+49%
+Long Cang
+Chen Xiaomin
+364,634,979
+2,768,334
+0%
+Alkalami
+SIL International
+361,173,655
+2,791,015
+24%
+Waterfall
+Robert Leuschke
+357,970,671
+2,344,086
+1%
+Truculenta
+Omnibus-Type
+353,772,026
+2,024,390
+7%
+Combo
+Eduardo Tunni
+353,755,999
+213,622
+-5%
+Alkatra
+Suman Bhandary
+353,197,782
+3,349,139
+12%
+Smooch
+Robert Leuschke
+352,968,567
+1,512,629
+-4%
+IBM Plex Sans Thai Looped
+Mike Abbink
+Bold Monday
+351,999,106
+3,760,195
+20%
+Birthstone Bounce
+Robert Leuschke
+350,733,511
+2,164,423
+12%
+Miss Fajardose
+Sudtipos
+350,135,527
+565,181
+10%
+Butcherman
+Typomondo
+350,013,310
+856,063
+0%
+Preahvihear
+Danh Hong
+348,133,792
+577,632
+8%
+Bahiana
+Omnibus-Type
+346,001,584
+366,010
+7%
+Reddit Sans Condensed
+Stephen Hutchings
+OrangeRed
+345,174,542
+7,922,065
+121%
+Single Day
+DXKorea Inc
+344,320,864
+1,765,953
+-26%
+The Nautigal
+Robert Leuschke
+337,466,164
+1,605,537
+-12%
+Almendra Display
+Ana Sanfelippo
+333,575,434
+848,734
+-11%
+Kode Mono
+Isa Ozler
+330,603,735
+2,835,310
+-26%
+Stalinist One
+Alexey Maslov
+Jovanny Lemonad
+329,844,392
+719,612
+-3%
+Special Gothic Condensed One
+Alistair McCready
+328,402,678
+6,425,963
+-10%
+Zalando Sans
+Jakob Ekelund
+KH Type
+Zalando
+328,149,135
+11,752,578
+8%
+Trispace
+Tyler Finck
+ETC
+326,399,341
+1,474,822
+10%
+Genos
+Robert Leuschke
+325,001,699
+1,688,537
+8%
+Peddana
+Appaji Ambarisha Darbha
+321,031,334
+420,485
+8%
+Rubik Glitch
+NaN
+Luke Prowse
+320,888,632
+3,323,174
+39%
+Kablammo
+Vectro Type Foundry
+Travis Kochel
+Lizy Gershenzon
+Daria Cohen
+Ethan Cohen
+320,475,714
+1,993,795
+-12%
+Noto Sans Symbols 2
+Google
+317,187,008
+5,699,882
+33%
+Special Gothic
+Alistair McCready
+312,518,703
+6,816,667
+84%
+Inclusive Sans
+Olivia King
+308,483,300
+6,622,659
+4%
+Benne
+John Harrington
+306,282,040
+796,533
+-15%
+Gulzar
+Borna Izadpanah
+Fiona Ross
+Alice Savoie
+Simon Cozens
+304,359,723
+2,970,644
+-18%
+Taprom
+Danh Hong
+Neapolitan
+303,586,689
+230,986
+2%
+Qahiri
+Khaled Hosny
+302,537,047
+2,077,644
+-11%
+Protest Strike
+Octavio Pardo
+300,746,407
+3,356,699
+0%
+Poltawski Nowy
+Adam Półtawski
+Mateusz Machalski
+Borys Kosmynka
+Ania Wieluńska
+298,164,831
+4,131,868
+21%
+Mr Bedfort
+Sudtipos
+297,413,281
+935,472
+158%
+Teachers
+Alfredo Marco Pradil
+Chank Diesel
+296,646,566
+3,513,004
+2%
+Aoboshi One
+Natsumi Matsuba
+296,273,678
+5,854,833
+25%
+Libre Barcode 39 Extended
+Lasse Fister
+294,718,977
+1,219,260
+14%
+Comforter
+Robert Leuschke
+292,232,950
+1,440,691
+14%
+Ruge Boogie
+Robert Leuschke
+290,051,701
+192,808
+22%
+Chiron GoRound TC
+Tamcy
+289,374,280
+7,225,641
+34%
+Borel
+Rosalie Wagner
+288,603,055
+4,584,245
+6%
+Sono
+Tyler Finck
+287,962,836
+1,518,249
+5%
+Texturina
+Guillermo Torres
+Omnibus-Type
+287,096,414
+1,173,906
+-5%
+Fruktur
+Viktoriya Grabowska
+Eben Sorkin
+285,452,340
+802,934
+-1%
+Bungee Hairline
+David Jonathan Ross
+285,331,895
+443,945
+26%
+Jersey 10
+Sarah Cadigan-Fried
+284,749,460
+6,996,282
+68%
+Bungee Outline
+David Jonathan Ross
+279,475,936
+878,882
+-37%
+Passions Conflict
+Robert Leuschke
+279,248,180
+1,221,279
+-10%
+Jaro
+Agyei Archer
+Céline Hurka
+Mirko Velimirović
+274,681,784
+1,861,294
+-5%
+Bonbon
+Cyreal
+272,539,155
+437,803
+-11%
+Gentium Book Plus
+SIL International
+272,155,052
+2,647,770
+10%
+Kirang Haerang
+Woowahan Brothers
+272,066,440
+434,500
+-5%
+Phudu
+Dương Trần
+271,849,323
+4,368,314
+0%
+Beau Rivage
+Robert Leuschke
+271,251,113
+2,159,792
+42%
+Ga Maamli
+Afotey Clement Nii Odai
+Ama Diaka
+David Abbey-Thompson
+270,660,110
+477,859
+-51%
+Freeman
+Rodrigo Fuenzalida
+Aoife Mooney
+Vernon Adams
+269,686,912
+3,423,787
+12%
+Mooli
+Vernon Adams
+267,128,550
+2,070,012
+8%
+Anta
+Sergej Lebedev
+265,378,086
+3,636,483
+26%
+Doto
+Óliver Lalan
+264,883,351
+8,788,910
+38%
+New Tegomin
+Kousuke Nagai
+264,293,276
+809,233
+12%
+Chenla
+Danh Hong
+263,769,319
+392,563
+31%
+Kaisei HarunoUmi
+Font-Kai
+263,122,227
+1,118,941
+9%
+Edu TAS Beginner
+Tina Anderson
+Corey Anderson
+262,688,488
+2,172,699
+21%
+IBM Plex Sans Devanagari
+Mike Abbink
+Bold Monday
+262,490,875
+2,516,568
+3%
+Festive
+Robert Leuschke
+260,089,939
+1,129,894
+-8%
+Gidugu
+Purushoth Kumar Guttula
+252,625,834
+883,126
+11%
+Protest Riot
+Octavio Pardo
+251,492,255
+2,429,958
+-10%
+Redacted
+Christian Naths
+251,143,639
+1,149,279
+-10%
+Anek Gujarati
+Ek Type
+249,515,548
+2,261,315
+-22%
+Sour Gummy
+Stefie Justprince
+248,739,729
+3,560,893
+-5%
+Solitreo
+Nathan Gross
+Bryan Kirschen
+247,868,635
+1,466,927
+9%
+Sigmar
+Vernon Adams
+243,851,565
+943,527
+8%
+Yaldevi
+Mooniak
+240,490,214
+859,663
+7%
+Imperial Script
+Robert Leuschke
+240,396,613
+2,964,783
+16%
+Shippori Antique B1
+FONTDASU
+239,761,064
+1,312,922
+16%
+Tourney
+Tyler Finck
+ETC
+238,190,350
+2,089,167
+0%
+Lavishly Yours
+Robert Leuschke
+237,703,909
+2,178,397
+-19%
+Kumar One Outline
+Indian Type Foundry
+234,199,583
+173,019
+4%
+BIZ UDMincho
+Type Bank Co.
+Morisawa Inc.
+233,561,085
+1,992,709
+-2%
+Noto Serif Telugu
+Google
+230,297,934
+2,144,176
+15%
+Bonheur Royale
+Robert Leuschke
+229,233,997
+2,032,002
+-7%
+Praise
+Robert Leuschke
+225,425,583
+640,707
+-10%
+Zen Tokyo Zoo
+Yoshimichi Ohira
+223,090,861
+1,425,600
+-14%
+Rubik Scribble
+NaN
+Luke Prowse
+222,996,134
+215,225
+8%
+Noto Sans NKo Unjoined
+Google
+222,864,670
+61,412
+5%
+Lexend Tera
+Bonnie Shaver-Troup
+Thomas Jockin
+Santiago Orozco
+Héctor Gómez
+Superunion
+222,804,654
+826,871
+-1%
+Joan
+Paolo Biagini
+220,275,228
+1,770,045
+-12%
+Luxurious Script
+Robert Leuschke
+219,340,469
+2,977,554
+41%
+Boldonse
+Universitype
+218,594,322
+2,245,598
+14%
+Tilt Prism
+Andy Clymer
+217,703,261
+655,663
+21%
+Noto Serif Kannada
+Google
+217,109,900
+2,047,389
+40%
+Bruno Ace SC
+Astigmatic
+216,949,761
+1,045,322
+1%
+Tiro Kannada
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Kaja Słojewska
+209,054,488
+445,927
+-7%
+Mynerve
+Carolina Short
+208,894,903
+1,637,959
+17%
+Darumadrop One
+Maniackers Design
+208,192,192
+3,315,219
+-6%
+Tiny5
+Stefan Schmidt
+206,243,239
+4,162,287
+32%
+Koh Santepheap
+Danh Hong
+205,402,128
+1,691,305
+-8%
+Moulpali
+Danh Hong
+204,119,487
+346,105
+2%
+Dhurjati
+Purushoth Kumar Guttula
+202,537,143
+962,022
+-6%
+Noto Sans Gothic
+Google
+202,148,218
+1,037,188
+33%
+Bagel Fat One
+Kyungwon Kim
+JAMO
+199,311,077
+6,411,132
+30%
+Noto Sans Ol Chiki
+Google
+198,895,195
+6,652,855
+7%
+Gwendolyn
+Robert Leuschke
+197,660,547
+1,227,764
+-1%
+Warnes
+Eduardo Tunni
+197,232,080
+68,319
+-10%
+Braah One
+Ashish Kumar
+196,908,880
+1,237,436
+-2%
+Chocolate Classical Sans
+Moonlit Owen
+196,740,088
+1,762,981
+11%
+Ballet
+Omnibus-Type
+Maximiliano Sproviero
+195,446,605
+2,743,011
+-15%
+Zalando Sans SemiExpanded
+Jakob Ekelund
+KH Type
+Zalando
+194,125,797
+6,670,908
+18%
+Vibes
+AbdElmomen Kadhim (blueMix)
+192,959,674
+315,276
+-17%
+Encode Sans SC
+Impallari Type
+Andres Torresi
+Jacques Le Bailly
+192,328,512
+809,704
+-12%
+Comme
+Vernon Adams
+187,623,368
+1,826,437
+9%
+Jersey 15
+Sarah Cadigan-Fried
+186,979,547
+2,423,399
+120%
+Anek Kannada
+Ek Type
+186,938,434
+2,542,575
+-6%
+Noto Music
+Google
+186,486,433
+1,847,525
+2%
+Rubik Wet Paint
+NaN
+Luke Prowse
+186,478,295
+1,610,154
+8%
+Marhey
+Nur Syamsi
+Bustanul Arifin
+185,136,511
+1,679,976
+30%
+Noto Sans Anatolian Hieroglyphs
+Google
+182,346,673
+380,045
+8%
+Amiri Quran
+Khaled Hosny
+Sebastian Kosch
+181,377,412
+5,042,907
+1%
+Tiro Devanagari Sanskrit
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Paul Hanslow
+181,093,368
+2,313,175
+20%
+Noto Sans Buhid
+Google
+181,009,550
+37,096
+2%
+Mea Culpa
+Robert Leuschke
+178,611,480
+1,644,134
+-9%
+Water Brush
+Robert Leuschke
+177,424,378
+883,271
+16%
+Noto Serif Tamil
+Google
+176,268,028
+2,644,408
+24%
+Climate Crisis
+Daniel Coull
+Eino Korkala
+176,202,470
+1,625,866
+-22%
+Bahianita
+Omnibus-Type
+176,085,491
+185,286
+6%
+Noto Sans Samaritan
+Google
+175,681,301
+2,084,858
+10%
+Baskervville SC
+ANRT
+175,408,875
+1,668,775
+-10%
+Lumanosimo
+The DocRepair Project
+Eduardo Tunni
+174,824,646
+251,709
+11%
+Handjet
+Rosetta
+David Březina
+172,956,385
+1,723,662
+60%
+Bodoni Moda SC
+Owen Earl
+168,902,717
+2,299,214
+18%
+Gasoek One
+Jiashuo Zhang
+JAMO
+168,523,860
+2,442,121
+40%
+Ysabeau
+Christian Thalmann
+167,905,670
+1,494,883
+32%
+Inspiration
+Robert Leuschke
+166,465,967
+645,427
+-11%
+Science Gothic
+Thomas Phinney
+Vassil Kateliev
+Brandon Buerkle
+166,335,270
+11,556,582
+-5%
+Hanalei
+Astigmatic
+165,877,578
+119,666
+-13%
+BioRhyme Expanded
+Aoife Mooney
+163,713,729
+416,732
+-2%
+Hubot Sans
+Tobias Bjerrome Ahlin
+Github
+Degarism Studio
+Sebastian Carewe
+163,147,043
+1,806,862
+-7%
+Playwrite US Trad
+TypeTogether
+Veronika Burian
+José Scaglione
+162,726,064
+2,759,680
+-8%
+Nata Sans
+Daniel Uzquiano
+158,884,383
+2,239,673
+0%
+Tac One
+Afrotype
+Seyi Olusanya
+Eyiyemi Adegbite
+David Udoh
+Mirko Velimirović
+158,653,782
+87,913
+0%
+Noto Sans Mandaic
+Google
+153,541,259
+29,407
+-15%
+Suravaram
+Purushoth Kumar Guttula
+153,350,104
+234,265
+-5%
+Castoro Titling
+Tiro Typeworks
+John Hudson
+151,078,182
+1,232,482
+-18%
+Victor Mono
+Rune Bjørnerås
+148,202,519
+2,011,509
+9%
+Noto Serif Khmer
+Google
+147,746,093
+2,174,765
+-19%
+Island Moments
+Robert Leuschke
+146,396,516
+669,310
+4%
+Tiro Devanagari Marathi
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Paul Hanslow
+143,201,926
+1,408,213
+18%
+Noto Sans Tai Viet
+Google
+142,799,579
+1,051,474
+25%
+LXGW WenKai TC
+LXGW
+141,739,351
+5,819,872
+57%
+Faculty Glyphic
+Koto Studio
+141,483,205
+2,261,811
+-5%
+Libertinus Serif
+Philipp H. Poll
+140,575,880
+5,190,860
+-13%
+Atkinson Hyperlegible Mono
+Braille Institute
+Applied Design Works
+Elliott Scott
+Megan Eiswerth
+Letters From Sweden
+139,818,925
+5,628,970
+55%
+Yuji Boku
+Kinuta Font Factory
+139,081,190
+2,284,930
+27%
+Nuosu SIL
+SIL International
+137,271,826
+707,615
+0%
+Sansation
+Bernd Montag
+136,949,307
+1,434,878
+11%
+Ysabeau Infant
+Christian Thalmann
+136,720,196
+978,481
+-28%
+Playwrite DE Grund
+TypeTogether
+Veronika Burian
+José Scaglione
+136,213,454
+1,024,389
+7%
+Edu NSW ACT Foundation
+Tina Anderson
+Corey Anderson
+134,656,812
+627,136
+-24%
+Anek Gurmukhi
+Ek Type
+134,463,156
+583,735
+32%
+Hedvig Letters Sans
+Kanon Foundry
+Alexander Örn
+Tor Weibull
+Hedvig
+133,694,563
+2,738,696
+-25%
+Asta Sans
+42dot
+133,682,561
+4,661,964
+6%
+M PLUS U
+Coji Morishita
+133,591,596
+279,689
+-16%
+Noto Serif Armenian
+Google
+132,687,675
+1,824,563
+10%
+Lugrasimo
+The DocRepair Project
+Astigmatic
+132,178,313
+987,888
+-6%
+Playwrite CU
+TypeTogether
+Veronika Burian
+José Scaglione
+130,996,025
+1,400,004
+-28%
+Gideon Roman
+Robert Leuschke
+130,958,319
+801,841
+-2%
+Caramel
+Robert Leuschke
+129,221,421
+552,678
+5%
+My Soul
+Robert Leuschke
+128,384,006
+488,223
+-8%
+Libre Barcode EAN13 Text
+Lasse Fister
+127,549,255
+764,937
+35%
+Alan Sans
+Raphaël Ronot
+Samar Zureik
+127,114,605
+2,942,083
+-2%
+Noto Sans Tagalog
+Google
+126,945,191
+1,190,246
+17%
+Hubballi
+Erin McLaughlin
+126,355,794
+578,388
+-15%
+Cactus Classical Serif
+Henry Chan
+Tian Haidong
+Moonlit Owen
+125,995,984
+2,308,335
+14%
+Libertinus Math
+Philipp H. Poll
+125,909,653
+4,401,457
+-21%
+Rubik Spray Paint
+NaN
+Luke Prowse
+125,055,366
+1,613,396
+-6%
+Updock
+Robert Leuschke
+124,055,126
+814,668
+-2%
+Edu VIC WA NT Beginner
+Tina Anderson
+Corey Anderson
+121,331,075
+279,595
+5%
+Noto Sans Canadian Aboriginal
+Google
+121,151,944
+822,134
+-25%
+Ruwudu
+SIL International
+119,601,376
+3,626,121
+2%
+Neonderthaw
+Robert Leuschke
+119,064,973
+917,888
+-19%
+Alumni Sans Inline One
+Robert Leuschke
+118,267,621
+453,565
+-12%
+Alumni Sans Pinstripe
+Robert Leuschke
+117,929,694
+713,825
+5%
+Noto Serif Lao
+Google
+117,458,733
+457,174
+11%
+Luxurious Roman
+Robert Leuschke
+117,454,420
+1,018,301
+1%
+Nabla
+Arthur Reinders Folmer
+Just van Rossum
+116,777,193
+1,235,146
+0%
+Bruno Ace
+Astigmatic
+115,698,112
+781,415
+-4%
+Noto Serif Gujarati
+Google
+114,925,857
+1,588,174
+23%
+Uchen
+Christopher J. Fynn
+114,895,018
+447,376
+16%
+Reem Kufi Fun
+Khaled Hosny
+Santiago Orozco
+110,980,627
+916,919
+-7%
+Langar
+Typeland
+Alessia Mazzarella
+110,971,798
+349,107
+-33%
+Diphylleia
+Minha Hyung
+JAMO
+110,728,484
+546,306
+11%
+Rubik Vinyl
+NaN
+Luke Prowse
+110,176,349
+255,893
+11%
+Rubik Iso
+NaN
+Luke Prowse
+110,005,735
+431,802
+-13%
+Tiro Gurmukhi
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Paul Hanslow
+109,464,795
+330,510
+49%
+Liter
+Anton Skugarov
+Alexandr Ivanin
+109,411,532
+1,520,793
+-34%
+Alumni Sans Collegiate One
+Robert Leuschke
+109,246,378
+408,608
+-3%
+Noto Serif Ahom
+Google
+108,883,180
+188,737
+-18%
+Jacquard 12
+Sarah Cadigan-Fried
+107,134,551
+866,396
+11%
+Playpen Sans Arabic
+TypeTogether
+Azza Alameddine
+Laura Meseguer
+Veronika Burian
+José Scaglione
+106,841,123
+1,208,118
+13%
+Rubik Distressed
+NaN
+Luke Prowse
+106,282,647
+576,966
+6%
+Badeen Display
+Hani Alasadi
+105,821,524
+1,352,203
+-7%
+Noto Sans Osmanya
+Google
+105,179,149
+603,024
+-3%
+Babylonica
+Robert Leuschke
+104,246,356
+721,070
+-14%
+Noto Serif Sinhala
+Google
+104,237,926
+692,457
+18%
+Edu AU VIC WA NT Hand
+Tina Anderson
+Corey Anderson
+104,182,311
+1,194,923
+19%
+Sedan SC
+Sebastián Salazar
+104,064,988
+502,041
+-10%
+Oi
+Kostas Bartsokas
+103,875,069
+702,333
+-37%
+TASA Orbiter
+Local Remote
+Weizhong Zhang
+102,927,166
+3,973,704
+-5%
+Playwrite HU
+TypeTogether
+Veronika Burian
+José Scaglione
+102,607,126
+206,079
+-3%
+Winky Sans
+Typofactur
+102,272,320
+1,395,446
+-16%
+Fleur De Leah
+Robert Leuschke
+101,878,208
+816,236
+4%
+Bitcount Single
+Petr van Blokland
+101,726,498
+3,633,472
+-3%
+Playwrite IS
+TypeTogether
+Veronika Burian
+José Scaglione
+101,685,875
+995,970
+34%
+Noto Sans Mongolian
+Google
+100,196,315
+1,478,455
+-32%
+Stack Sans Text
+Koto
+99,812,231
+3,622,424
+4%
+Grey Qo
+Robert Leuschke
+99,661,356
+585,242
+-6%
+National Park
+Andrea Herstowski
+Ben Hoepner
+Jeremy Shellhorn
+98,630,688
+2,970,764
+29%
+Kapakana
+Kousuke Nagai
+98,523,807
+834,435
+9%
+Anek Odia
+Ek Type
+98,436,766
+1,434,617
+-11%
+Bitcount Grid Double
+Petr van Blokland
+97,965,054
+6,855,066
+-18%
+Moderustic
+Tural Alisoy
+97,877,534
+1,357,339
+-9%
+Montserrat Underline
+Julieta Ulanovsky
+Sol Matas
+Juan Pablo del Peral
+Jacques Le Bailly
+97,622,108
+1,084,538
+1%
+New Amsterdam
+Vladimir Nikolic
+97,064,673
+724,145
+1%
+Mozilla Headline
+Studio DRAMA
+96,252,775
+2,267,029
+-7%
+Mozilla Text
+Studio DRAMA
+95,036,999
+3,960,669
+-12%
+Reem Kufi Ink
+Khaled Hosny
+Santiago Orozco
+94,610,201
+646,026
+-2%
+Zen Loop
+Yoshimichi Ohira
+93,897,269
+195,063
+-15%
+Noto Rashi Hebrew
+Google
+92,648,061
+713,708
+41%
+Blaka
+Mohamed Gaber
+92,486,163
+350,410
+3%
+Edu NSW ACT Cursive
+Tina Anderson
+Corey Anderson
+92,433,873
+1,649,040
+31%
+Tiro Telugu
+Tiro Typeworks
+John Hudson
+Fiona Ross
+Kaja Słojewska
+92,245,136
+588,703
+0%
+Tai Heritage Pro
+SIL International
+90,990,196
+356,414
+-19%
+Bungee Tint
+David Jonathan Ross
+90,698,626
+333,064
+-2%
+Send Flowers
+Robert Leuschke
+90,001,320
+842,103
+-40%
+Aref Ruqaa Ink
+Abdullah Aref
+Khaled Hosny
+Hermann Zapf
+89,810,702
+545,156
+76%
+Noto Sans Thaana
+Google
+89,616,300
+1,065,690
+-22%
+Noto Sans Adlam
+Google
+89,317,382
+456,750
+-11%
+Stack Sans Headline
+Koto
+89,167,156
+3,393,776
+-5%
+Micro 5
+Sarah Cadigan-Fried
+88,937,171
+494,538
+-47%
+Geom
+Thanos Poulakidas
+88,894,901
+1,763,868
+14%
+Konkhmer Sleokchher
+Suon May Sophanith
+88,668,139
+664,974
+-19%
+Orbit
+Sooun Cho
+JAMO
+88,447,513
+753,217
+13%
+Rubik Beastly
+NaN
+Luke Prowse
+88,059,908
+220,573
+13%
+Noto Sans Coptic
+Google
+87,848,131
+3,738,429
+-97%
+Noto Sans Sora Sompeng
+Google
+87,755,336
+377,891
+-4%
+Momo Signature
+Type Associates
+87,697,465
+3,653,217
+2%
+Flow Rounded
+Dan Ross
+87,584,786
+135,126
+-23%
+Labrada
+Mercedes Jáuregui
+Omnibus-Type
+86,203,972
+344,560
+-26%
+Bacasime Antique
+The DocRepair Project
+Claus Eggers Sørensen
+85,461,656
+588,054
+2%
+Foldit
+Sophia Tai
+85,042,716
+521,288
+32%
+Cascadia Mono
+Aaron Bell
+Mohamad Dakak
+Viktoriya Grabowska
+Liron Lavi Turkenich
+84,751,801
+677,064
+32%
+Wittgenstein
+Jörg Drees
+84,558,087
+1,280,487
+-26%
+Huninn
+justfont
+84,026,484
+4,023,330
+47%
+Vend Sans
+Bloom Type Foundry
+Baptiste Guesnon
+82,823,137
+2,129,963
+18%
+Beiruti
+Boutros Fonts
+Arlette Boutros
+Volker Schnebel
+82,650,971
+2,027,112
+-2%
+Twinkle Star
+Robert Leuschke
+81,990,792
+543,291
+-26%
+Syne Tactile
+Bonjour Monde
+Lucas Descroix
+79,569,240
+226,211
+-9%
+Noto Sans Glagolitic
+Google
+79,450,837
+182,610
+57%
+Playwrite IN
+TypeTogether
+Veronika Burian
+José Scaglione
+78,425,762
+1,237,493
+-12%
+Ojuju
+Ụdị Foundry
+Chisaokwu Joboson
+Mirko Velimirović
+78,350,681
+846,221
+-32%
+Noto Serif Tibetan
+Google
+78,070,899
+1,829,282
+-26%
+Noto Sans Javanese
+Google
+77,973,686
+740,418
+7%
+Monomakh
+Aleksandr Andreev
+Nikita Simmons
+77,420,437
+968,038
+42%
+Grechen Fuemen
+Robert Leuschke
+75,764,279
+278,426
+10%
+Playpen Sans Hebrew
+TypeTogether
+Tom Grace
+Laura Meseguer
+Veronika Burian
+José Scaglione
+75,527,457
+718,431
+5%
+Playwrite GB S
+TypeTogether
+Veronika Burian
+José Scaglione
+74,635,749
+282,594
+-6%
+Love Light
+Robert Leuschke
+74,558,459
+443,839
+-8%
+Cascadia Code
+Aaron Bell
+Mohamad Dakak
+Viktoriya Grabowska
+Liron Lavi Turkenich
+73,876,536
+1,165,490
+33%
+Dai Banna SIL
+SIL International
+73,621,322
+751,544
+-24%
+Explora
+Robert Leuschke
+73,592,068
+336,840
+6%
+Playwrite AU SA
+TypeTogether
+Veronika Burian
+José Scaglione
+73,523,817
+671,299
+-28%
+Mingzat
+SIL International
+72,391,106
+90,603
+-26%
+SN Pro
+Tobias Whetton
+Supernotes
+71,729,882
+1,339,638
+8%
+Jersey 20
+Sarah Cadigan-Fried
+71,249,402
+794,038
+19%
+Palette Mosaic
+Shibuya Font
+70,863,697
+153,748
+-17%
+Sixtyfour Convergence
+Simon Cozens
+Jens Kutílek
+70,347,739
+488,558
+-13%
+Arsenal SC
+Andrij Shevchenko
+70,283,991
+896,859
+-12%
+Big Shoulders Stencil
+Patric King
+69,740,129
+1,110,194
+20%
+Sassy Frass
+Robert Leuschke
+69,518,913
+268,833
+-9%
+Libertinus Sans
+Philipp H. Poll
+69,048,049
+2,026,483
+48%
+Playpen Sans Deva
+TypeTogether
+Pooja Saxena
+Gunjan Panchal
+Laura Meseguer
+Veronika Burian
+José Scaglione
+68,590,393
+241,399
+-16%
+Tiro Tamil
+Tiro Typeworks
+Fernando Mello
+Fiona Ross
+Kaja Słojewska
+68,233,838
+689,181
+30%
+Sixtyfour
+Jens Kutílek
+68,029,958
+651,117
+38%
+Sedan
+Sebastián Salazar
+67,886,601
+496,436
+39%
+LXGW WenKai Mono TC
+LXGW
+67,609,537
+646,005
+-3%
+Flow Block
+Dan Ross
+67,047,435
+250,269
+-6%
+Elms Sans
+Amarachi Nwauwa
+Gida Type Studio
+66,679,504
+1,760,288
+-2%
+Gidole
+Andreas Larsen
+66,602,670
+351,008
+3%
+Noto Sans Syloti Nagri
+Google
+66,422,501
+121,848
+-11%
+Tsukimi Rounded
+Takashi Funayama
+65,770,046
+355,984
+34%
+Momo Trust Display
+Type Associates
+65,645,112
+1,607,676
+22%
+Playpen Sans Thai
+TypeTogether
+Sirin Gunkloy
+Laura Meseguer
+Veronika Burian
+José Scaglione
+65,445,675
+176,324
+48%
+Noto Sans Tangsa
+Google
+64,944,321
+570,589
+-6%
+Rubik Gemstones
+NaN
+Luke Prowse
+64,179,015
+292,104
+2%
+Lunasima
+The DocRepair Project
+Google
+63,454,864
+565,832
+69%
+Redacted Script
+Christian Naths
+62,631,040
+282,357
+17%
+Manufacturing Consent
+Fredrick Brennan
+62,262,688
+1,141,951
+-6%
+Playwrite AU NSW
+TypeTogether
+Veronika Burian
+José Scaglione
+61,669,202
+985,796
+1%
+Shizuru
+Shibuya Font
+61,483,824
+503,170
+-9%
+Noto Serif Balinese
+Google
+61,152,898
+245,445
+1%
+Playwrite VN Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+61,028,748
+944,222
+-56%
+Noto Sans Hanunoo
+Google
+60,881,089
+289,028
+9%
+Petemoss
+Robert Leuschke
+60,620,746
+272,330
+0%
+Noto Serif Vithkuqi
+Google
+60,060,436
+143,718
+-7%
+Playwrite NO
+TypeTogether
+Veronika Burian
+José Scaglione
+59,847,491
+1,237,492
+-1%
+Kolker Brush
+Robert Leuschke
+59,610,410
+410,544
+12%
+Splash
+Robert Leuschke
+59,254,176
+304,401
+-42%
+Tapestry
+Robert Leuschke
+58,275,923
+145,295
+0%
+Ancizar Serif
+Universidad Nacional de Colombia (UNAL)
+César Puertas
+Viviana Monsalve
+Julián Moncada
+57,832,810
+1,558,151
+-9%
+Workbench
+Jens Kutílek
+57,084,719
+379,436
+8%
+Rubik Microbe
+NaN
+Luke Prowse
+56,710,738
+206,722
+-5%
+Are You Serious
+Robert Leuschke
+56,280,210
+275,880
+-8%
+Jacquard 24
+Sarah Cadigan-Fried
+56,112,549
+666,478
+6%
+Story Script
+Lana Roulhac
+Ben Buysse
+56,027,939
+1,946,166
+-5%
+Rubik Puddles
+NaN
+Luke Prowse
+55,596,538
+256,740
+0%
+Noto Sans Tamil Supplement
+Google
+55,229,629
+34,319
+-8%
+Kings
+Robert Leuschke
+55,018,832
+380,312
+-31%
+Edu AU VIC WA NT Guides
+Tina Anderson
+Corey Anderson
+54,857,269
+135,619
+-12%
+Momo Trust Sans
+Type Associates
+53,451,328
+1,658,707
+-12%
+Sekuya
+SEKUYA
+52,864,127
+3,248,887
+38%
+M PLUS Code Latin
+Coji Morishita
+52,219,969
+192,471
+-16%
+Noto Serif Ethiopic
+Google
+52,175,959
+629,751
+-1%
+Rubik Glitch Pop
+NaN
+Luke Prowse
+52,089,228
+245,922
+-15%
+Noto Sans Linear A
+Google
+51,683,752
+444,834
+-7%
+Rock 3D
+Shibuya Font
+51,604,380
+178,345
+-17%
+Ole
+Robert Leuschke
+51,336,910
+279,023
+14%
+Rubik 80s Fade
+NaN
+Luke Prowse
+51,007,638
+241,554
+3%
+Cherish
+Robert Leuschke
+50,453,983
+191,933
+-25%
+Estonia
+Robert Leuschke
+50,192,852
+226,156
+5%
+Noto Serif Tangut
+Google
+50,147,869
+276,368
+12%
+Noto Sans Carian
+Google
+49,047,039
+204,841
+18%
+Ponomar
+Aleksandr Andreev
+48,881,883
+285,008
+6%
+Rubik Burned
+NaN
+Luke Prowse
+48,531,411
+263,852
+6%
+Noto Sans Bhaiksuki
+Google
+48,510,056
+670,579
+-12%
+Agu Display
+Seun Badejo
+48,355,449
+223,977
+-4%
+Protest Guerrilla
+Octavio Pardo
+48,350,209
+285,245
+30%
+Edu AU VIC WA NT Pre
+Tina Anderson
+Corey Anderson
+47,925,784
+97,902
+9%
+Noto Sans Gunjala Gondi
+Google
+47,748,693
+32,521
+-11%
+Noto Sans Nandinagari
+Google
+47,041,511
+265,637
+49%
+Edu QLD Beginner
+Tina Anderson
+Corey Anderson
+45,947,530
+140,802
+-2%
+Playwrite AU QLD
+TypeTogether
+Veronika Burian
+José Scaglione
+45,880,552
+532,763
+3%
+Rubik Marker Hatch
+NaN
+Luke Prowse
+45,506,207
+129,125
+5%
+BBH Bartle
+Studio DRAMA
+45,406,190
+1,047,656
+9%
+Playwrite US Modern
+TypeTogether
+Veronika Burian
+José Scaglione
+44,554,924
+287,220
+45%
+Noto Sans Batak
+Google
+44,335,588
+229,154
+-22%
+Rubik Pixels
+NaN
+Luke Prowse
+44,190,282
+263,719
+3%
+Jacquarda Bastarda 9
+Sarah Cadigan-Fried
+43,393,900
+344,566
+-11%
+Playwrite PL
+TypeTogether
+Veronika Burian
+José Scaglione
+43,343,980
+637,639
+28%
+Bitcount Prop Single
+Petr van Blokland
+43,229,141
+661,921
+42%
+Jaini
+Ek Type
+43,175,518
+124,008
+-3%
+WDXL Lubrifont JP N
+NightFurySL2001
+43,081,643
+528,165
+32%
+Danfo
+Afrotype
+Seyi Olusanya
+Eyiyemi Adegbite
+David Udoh
+Mirko Velimirović
+42,129,889
+168,240
+-9%
+Ubuntu Sans Mono
+Dalton Maag
+41,865,073
+692,432
+-1%
+Stack Sans Notch
+Koto
+41,073,993
+1,482,579
+25%
+Moo Lah Lah
+Robert Leuschke
+40,980,467
+107,923
+-7%
+Iansui
+But Ko
+40,927,275
+1,037,773
+24%
+Moirai One
+Jiyeon Park
+JAMO
+40,901,060
+126,450
+2%
+Noto Sans Avestan
+Google
+40,866,954
+86,098
+7%
+Noto Sans Cypro Minoan
+Google
+40,764,037
+239,081
+-8%
+Ancizar Sans
+Universidad Nacional de Colombia (UNAL)
+César Puertas
+Viviana Monsalve
+Julián Moncada
+39,939,643
+587,987
+7%
+Winky Rough
+Typofactur
+39,869,184
+232,560
+-22%
+Slackside One
+Maniackers Design
+39,832,419
+287,057
+-5%
+Annapurna SIL
+SIL International
+39,630,020
+249,491
+-5%
+Pliant
+Non Foundry
+Jona Saucedo
+39,475,892
+1,466,069
+-35%
+Noto Sans Cherokee
+Google
+39,267,327
+375,392
+-10%
+Finlandica Text
+Helsinki Type Studio
+Niklas Ekholm
+Juho Hiilivirta
+Jaakko Suomalainen
+38,784,847
+4,348,181
+55%
+Chiron Hei HK
+Tamcy
+38,403,070
+974,220
+72%
+Playwrite HR
+TypeTogether
+Veronika Burian
+José Scaglione
+38,350,187
+326,931
+-32%
+Edu AU VIC WA NT Dots
+Tina Anderson
+Corey Anderson
+37,999,075
+108,676
+-4%
+Kalnia Glaze
+Frida Medrano
+37,836,770
+156,291
+12%
+Noto Serif Myanmar
+Google
+37,715,853
+387,339
+8%
+Matemasie
+Adam Yeo
+37,511,961
+193,761
+-5%
+Noto Sans Adlam Unjoined
+Google
+37,370,039
+103,891
+0%
+Epunda Sans
+Typofactur
+36,729,123
+785,478
+-10%
+Noto Serif Oriya
+Google
+36,488,599
+228,125
+-10%
+Noto Sans Balinese
+Google
+36,115,673
+186,122
+-28%
+Rubik Storm
+NaN
+Luke Prowse
+36,078,701
+343,313
+10%
+Playwrite VN
+TypeTogether
+Veronika Burian
+José Scaglione
+35,566,366
+110,891
+41%
+Noto Sans Pahawh Hmong
+Google
+35,326,895
+420,395
+-10%
+Noto Sans Elbasan
+Google
+35,219,508
+1,798,244
+-38%
+Noto Sans Nag Mundari
+Google
+35,197,695
+305,429
+-31%
+Noto Sans Multani
+Google
+34,910,218
+308,945
+-42%
+Gajraj One
+Saurabh Sharma
+34,745,572
+251,737
+10%
+Grandiflora One
+Haesung Cho
+JAMO
+34,526,095
+215,556
+41%
+Noto Sans Syriac
+Google
+34,468,295
+236,018
+2%
+Noto Serif NP Hmong
+Google
+34,266,880
+102,780
+-5%
+Noto Sans Old Hungarian
+Google
+33,925,328
+135,463
+-1%
+BBH Bogle
+Studio DRAMA
+33,365,954
+353,659
+32%
+Noto Sans Chakma
+Google
+33,240,933
+433,775
+-71%
+Noto Sans Egyptian Hieroglyphs
+Google
+32,504,500
+342,307
+-11%
+Blaka Hollow
+Mohamed Gaber
+32,410,939
+113,004
+27%
+Chiron Sung HK
+Tamcy
+32,291,613
+662,839
+148%
+Noto Traditional Nushu
+Google
+32,247,563
+121,599
+-2%
+Playwrite IT Moderna
+TypeTogether
+Veronika Burian
+José Scaglione
+32,234,988
+146,539
+14%
+Noto Serif Toto
+Google
+31,571,788
+163,250
+8%
+Playwrite DK Loopet
+TypeTogether
+Veronika Burian
+José Scaglione
+31,488,531
+185,639
+-11%
+Noto Sans Limbu
+Google
+31,350,237
+55,874
+-50%
+Puppies Play
+Robert Leuschke
+30,868,089
+100,072
+-1%
+Noto Sans Old Italic
+Google
+30,862,692
+203,583
+34%
+Yuji Hentaigana Akari
+Kinuta Font Factory
+30,796,373
+100,596
+-7%
+Ingrid Darling
+Robert Leuschke
+30,743,414
+207,930
+6%
+Noto Sans Old Persian
+Google
+30,608,797
+137,964
+0%
+Noto Sans Syriac Eastern
+Google
+30,474,785
+128,549
+-14%
+Tagesschrift
+Yanone
+30,385,871
+163,851
+29%
+Noto Sans Sundanese
+Google
+30,176,156
+123,458
+-9%
+Noto Sans Linear B
+Google
+30,077,507
+40,380
+-11%
+Noto Serif Yezidi
+Google
+30,001,842
+156,312
+-6%
+Noto Sans Nabataean
+Google
+29,981,866
+265,345
+-69%
+Noto Sans Shavian
+Google
+29,968,641
+322,753
+-37%
+Noto Sans Kaithi
+Google
+29,746,736
+272,230
+-41%
+Noto Serif Gurmukhi
+Google
+29,635,342
+862,197
+49%
+Playwrite AT
+TypeTogether
+Veronika Burian
+José Scaglione
+29,568,963
+357,307
+-10%
+Bitcount Grid Single
+Petr van Blokland
+29,397,633
+345,724
+-13%
+Rubik Doodle Triangles
+NaN
+Luke Prowse
+29,048,521
+103,184
+6%
+Akt
+Dmitry Grenev
+28,973,663
+963,817
+-12%
+Intel One Mono
+Intel Corporation
+Frere-Jones Type
+28,772,984
+736,737
+0%
+Noto Sans Vithkuqi
+Google
+28,694,116
+336,359
+-37%
+Noto Sans Marchen
+Google
+28,662,338
+337,801
+-14%
+WDXL Lubrifont SC
+NightFurySL2001
+28,344,383
+415,557
+11%
+Chokokutai
+Font Zone 108
+28,027,279
+351,924
+22%
+Hind Mysuru
+Indian Type Foundry
+27,938,685
+548,299
+91%
+BBH Hegarty
+Studio DRAMA
+27,692,431
+2,030,679
+23%
+TASA Explorer
+Local Remote
+Weizhong Zhang
+27,672,896
+603,211
+-19%
+Noto Sans Mende Kikakui
+Google
+27,609,500
+72,169
+-38%
+Noto Sans Cham
+Google
+27,535,487
+84,558
+1%
+Triodion
+Aleksandr Andreev
+27,507,328
+794,358
+2%
+Noto Sans Wancho
+Google
+27,472,065
+105,615
+-10%
+Noto Sans Indic Siyaq Numbers
+Google
+27,465,182
+133,348
+14%
+Alumni Sans SC
+Robert Leuschke
+27,405,614
+310,906
+37%
+Noto Sans NKo
+Google
+27,370,651
+315,848
+-35%
+Playwrite IE
+TypeTogether
+Veronika Burian
+José Scaglione
+27,264,930
+540,983
+1%
+Namdhinggo
+SIL International
+26,861,182
+242,448
+-18%
+Noto Sans Chorasmian
+Google
+26,816,554
+59,920
+41%
+Noto Sans Yi
+Google
+26,709,162
+151,644
+7%
+Noto Sans Tifinagh
+Google
+26,648,483
+356,015
+38%
+Iosevka Charon
+Juliette Pluto
+26,624,977
+724,136
+-27%
+SUSE Mono
+René Bieder
+26,622,737
+644,075
+-2%
+Playwrite AR
+TypeTogether
+Veronika Burian
+José Scaglione
+26,515,019
+246,975
+13%
+Noto Sans Lepcha
+Google
+26,514,009
+38,236
+-7%
+Noto Serif Khitan Small Script
+Google
+26,466,811
+51,270
+-1%
+Noto Sans Duployan
+Google
+26,320,228
+106,410
+-19%
+Noto Sans Miao
+Google
+26,225,231
+53,145
+-38%
+Playwrite BE VLG
+TypeTogether
+Veronika Burian
+José Scaglione
+26,053,772
+206,950
+-6%
+Sankofa Display
+Batsirai Madzonga
+26,016,728
+274,549
+66%
+Noto Sans Vai
+Google
+25,767,248
+158,539
+-68%
+Playwrite HR Lijeva
+TypeTogether
+Veronika Burian
+José Scaglione
+25,512,536
+115,627
+3%
+Lisu Bosa
+SIL International
+25,330,918
+147,086
+36%
+Noto Sans Tai Le
+Google
+25,328,433
+119,913
+15%
+Noto Sans Old North Arabian
+Google
+25,282,198
+86,266
+50%
+Asimovian
+Carolina Short
+25,174,817
+1,486,548
+-9%
+Noto Sans Bamum
+Google
+25,153,823
+96,126
+-38%
+Noto Sans Cypriot
+Google
+25,150,623
+334,945
+-87%
+Linefont
+Dmitry Ivanov
+25,100,919
+168,324
+13%
+Playwrite MX Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+24,921,067
+426,393
+17%
+Noto Sans Khojki
+Google
+24,591,492
+79,105
+24%
+WDXL Lubrifont TC
+NightFurySL2001
+24,313,524
+284,183
+46%
+Playwrite CA
+TypeTogether
+Veronika Burian
+José Scaglione
+24,026,300
+425,218
+-9%
+Noto Sans Takri
+Google
+23,978,921
+291,147
+-42%
+Noto Sans Deseret
+Google
+23,970,692
+67,550
+17%
+Noto Sans Old Permic
+Google
+23,920,752
+285,579
+-45%
+Noto Sans Mahajani
+Google
+23,914,070
+80,028
+-27%
+Noto Sans Imperial Aramaic
+Google
+23,318,175
+64,227
+-14%
+Noto Sans Newa
+Google
+23,312,028
+77,515
+-8%
+Noto Serif Dogra
+Google
+23,169,880
+149,708
+49%
+Playwrite DE SAS
+TypeTogether
+Veronika Burian
+José Scaglione
+23,125,825
+155,066
+-25%
+Noto Sans Old Turkic
+Google
+22,947,406
+176,259
+-1%
+Cossette Titre
+Cossette
+22,908,089
+531,570
+2%
+Noto Sans Sharada
+Google
+22,902,812
+126,555
+-34%
+Menbere
+Aleme Tadesse
+Sorkin Type
+Eben Sorkin
+22,881,216
+404,804
+104%
+Kay Pho Du
+SIL International
+22,838,453
+58,506
+7%
+Narnoor
+SIL International
+22,824,904
+216,710
+-22%
+Estedad
+Amin Abedi
+Fontamin
+22,768,466
+1,455,614
+-58%
+Noto Sans Caucasian Albanian
+Google
+22,739,388
+82,014
+25%
+Noto Sans Zanabazar Square
+Google
+22,436,976
+57,150
+2%
+Rubik Maps
+NaN
+Luke Prowse
+22,385,499
+118,268
+-6%
+Playwrite RO
+TypeTogether
+Veronika Burian
+José Scaglione
+22,348,433
+267,493
+-1%
+Rubik Maze
+NaN
+Luke Prowse
+22,202,105
+113,924
+4%
+Playwrite FR Moderne
+TypeTogether
+Veronika Burian
+José Scaglione
+22,120,755
+394,329
+43%
+Noto Serif Ottoman Siyaq
+Google
+22,110,912
+100,654
+16%
+Blaka Ink
+Mohamed Gaber
+22,089,952
+99,525
+18%
+Playwrite ES
+TypeTogether
+Veronika Burian
+José Scaglione
+21,410,153
+177,517
+-3%
+Playwrite NL
+TypeTogether
+Veronika Burian
+José Scaglione
+21,081,272
+146,882
+-5%
+Phetsarath
+Danh Hong
+20,949,020
+209,220
+6%
+Noto Serif Old Uyghur
+Google
+20,926,060
+72,520
+143%
+Noto Sans Brahmi
+Google
+20,824,614
+114,901
+-16%
+Wavefont
+Dmitry Ivanov
+20,789,232
+93,522
+-19%
+Libertinus Mono
+Philipp H. Poll
+20,754,614
+218,634
+1%
+Noto Sans PhagsPa
+Google
+20,743,580
+31,179
+-1%
+Noto Sans Meroitic
+Google
+20,724,483
+45,677
+-11%
+Rubik Broken Fax
+NaN
+Luke Prowse
+20,508,148
+183,774
+13%
+Noto Sans Sogdian
+Google
+20,313,905
+55,477
+-7%
+Noto Sans Medefaidrin
+Google
+20,256,474
+119,701
+33%
+Jacquard 12 Charted
+Sarah Cadigan-Fried
+20,229,413
+54,344
+11%
+Noto Sans Cuneiform
+Google
+20,133,090
+384,737
+-12%
+Noto Sans Osage
+Google
+20,056,496
+99,204
+1%
+Maname
+Pathum Egodawatta
+Mooniak
+20,041,269
+104,020
+4%
+Noto Sans Tirhuta
+Google
+19,909,916
+39,390
+10%
+Playwrite GB J
+TypeTogether
+Veronika Burian
+José Scaglione
+19,807,563
+153,055
+99%
+Noto Serif Makasar
+Google
+19,780,649
+88,234
+-2%
+Noto Sans Grantha
+Google
+19,708,145
+149,768
+-6%
+Noto Sans Tagbanwa
+Google
+19,697,018
+63,790
+-5%
+Playwrite MX
+TypeTogether
+Veronika Burian
+José Scaglione
+19,695,761
+122,871
+-16%
+Big Shoulders Inline
+Patric King
+19,633,801
+141,810
+129%
+Noto Sans Lisu
+Google
+19,390,853
+536,930
+-27%
+Noto Sans Runic
+Google
+19,254,657
+417,129
+15%
+Kedebideri
+SIL International
+19,158,835
+547,502
+-11%
+Jersey 20 Charted
+Sarah Cadigan-Fried
+19,073,872
+46,187
+-28%
+Noto Sans New Tai Lue
+Google
+19,071,721
+91,369
+167%
+Padyakke Expanded One
+James Puckett
+18,913,117
+63,250
+-22%
+Noto Sans Khudawadi
+Google
+18,903,770
+34,021
+-17%
+Cossette Texte
+Cossette
+18,561,862
+582,690
+6%
+Noto Sans Sunuwar
+Google
+18,519,520
+358,085
+-37%
+Noto Serif Grantha
+Google
+18,341,131
+73,629
+36%
+LXGW Marker Gothic
+LXGW
+18,261,664
+283,052
+18%
+Noto Sans Palmyrene
+Google
+18,178,952
+45,919
+9%
+Parastoo
+Saber Rastikerdar
+18,066,575
+208,383
+-10%
+Shafarik
+Aleksandr Andreev
+17,950,512
+112,770
+1%
+Bitcount Ink
+Petr van Blokland
+17,943,065
+75,661
+-26%
+Noto Sans Tai Tham
+Google
+17,897,599
+87,878
+53%
+Playwrite ZA
+TypeTogether
+Veronika Burian
+José Scaglione
+17,873,356
+310,132
+440%
+Ponnala
+Appaji Ambarisha Darbha
+17,775,505
+116,306
+-14%
+Noto Sans Inscriptional Pahlavi
+Google
+17,651,644
+72,079
+-23%
+Noto Sans Old South Arabian
+Google
+17,598,375
+47,738
+-6%
+Noto Sans Saurashtra
+Google
+17,577,248
+36,995
+-11%
+Yuji Hentaigana Akebono
+Kinuta Font Factory
+17,538,236
+67,942
+59%
+Noto Sans Hatran
+Google
+17,414,870
+45,456
+2%
+Alyamama
+Yazeed Omar
+17,238,194
+392,756
+33%
+Noto Sans Kawi
+Google
+17,236,942
+47,769
+-7%
+Noto Sans Kharoshthi
+Google
+17,140,177
+31,792
+-14%
+Noto Sans Lydian
+Google
+16,998,486
+61,447
+-4%
+Playwrite DK Uloopet
+TypeTogether
+Veronika Burian
+José Scaglione
+16,946,410
+253,399
+-3%
+Noto Sans Mayan Numerals
+Google
+16,862,660
+983,330
+-79%
+Cause
+Saurabh Sharma
+16,748,773
+369,487
+-25%
+Tuffy
+Thatcher Ulrich
+16,734,178
+538,210
+19%
+Playwrite NZ Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+16,667,845
+458,597
+608%
+Noto Sans Bassa Vah
+Google
+16,558,331
+32,324
+17%
+Noto Sans Elymaic
+Google
+16,534,783
+55,156
+15%
+Playwrite AU TAS
+TypeTogether
+Veronika Burian
+José Scaglione
+16,425,794
+123,350
+1%
+Yarndings 12
+Sarah Cadigan-Fried
+16,361,807
+46,169
+-11%
+Amarna
+Ishtār van Looy
+16,070,773
+495,792
+-15%
+Edu AU VIC WA NT Arrows
+Tina Anderson
+Corey Anderson
+16,012,557
+79,547
+-2%
+Noto Sans Nushu
+Google
+15,951,240
+34,463
+71%
+Libre Caslon Condensed
+Pablo Impallari
+Rodrigo Fuenzalida
+Ertekin Erdin
+15,664,491
+789,515
+96%
+Exile
+Bartłomiej Rózga
+15,640,426
+121,799
+1%
+UoqMunThenKhung
+Moonlit Owen
+15,537,152
+364,654
+0%
+Playwrite NZ
+TypeTogether
+Veronika Burian
+José Scaglione
+15,461,456
+79,670
+4%
+Miranda Sans
+Max Thunberg
+15,410,415
+842,138
+53%
+Rubik Lines
+NaN
+Luke Prowse
+15,376,249
+92,609
+44%
+Noto Sans Mro
+Google
+15,313,443
+26,240
+21%
+Bitcount
+Petr van Blokland
+15,279,960
+197,760
+-19%
+Noto Sans Buginese
+Google
+15,212,908
+108,236
+-3%
+Noto Sans Siddham
+Google
+15,201,559
+64,316
+61%
+Playwrite NG Modern
+TypeTogether
+Veronika Burian
+José Scaglione
+15,174,357
+89,725
+-5%
+Playwrite CZ
+TypeTogether
+Veronika Burian
+José Scaglione
+15,121,331
+135,179
+33%
+Karla Tamil Inclined
+Jonathan Pinhorn
+15,102,546
+107,479
+-5%
+Iosevka Charon Mono
+Juliette Pluto
+14,921,599
+453,047
+11%
+Coral Pixels
+Tanukizamurai
+14,921,535
+162,285
+-4%
+Noto Sans Inscriptional Parthian
+Google
+14,842,710
+61,421
+-11%
+Clarity City
+VMware
+Chris Simpson
+14,802,324
+720,349
+17%
+Geist Pixel
+Andrés Briganti
+Evil Rabbit
+Guillermo Rauch
+14,782,306
+625,633
+0%
+Isometra
+Ben Dunkle
+14,584,426
+438,497
+-48%
+Playwrite AU VIC Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+14,477,646
+160,245
+255%
+Jaini Purva
+Ek Type
+14,360,388
+127,755
+7%
+Noto Sans Masaram Gondi
+Google
+14,249,371
+33,890
+-7%
+Playwrite PT
+TypeTogether
+Veronika Burian
+José Scaglione
+14,206,351
+126,340
+43%
+Noto Sans SignWriting
+Google
+14,137,613
+58,998
+-3%
+Karla Tamil Upright
+Jonathan Pinhorn
+14,083,287
+120,463
+-5%
+Savate
+Plomb Type
+Max Esnée
+14,017,955
+184,413
+21%
+Edu SA Hand
+Tina Anderson
+Corey Anderson
+13,968,676
+295,267
+-18%
+Noto Sans Hanifi Rohingya
+Google
+13,945,240
+39,632
+-27%
+Noto Sans Kayah Li
+Google
+13,941,147
+24,190
+2%
+Noto Serif Dives Akuru
+Google
+13,934,003
+323,353
+-3%
+Playwrite BE WAL
+TypeTogether
+Veronika Burian
+José Scaglione
+13,868,796
+87,703
+38%
+Noto Sans Ugaritic
+Google
+13,761,688
+145,084
+32%
+Noto Serif Hentaigana
+Google
+13,708,309
+67,539
+14%
+Playwrite AU VIC
+TypeTogether
+Veronika Burian
+José Scaglione
+13,664,308
+85,939
+-20%
+Noto Sans Psalter Pahlavi
+Google
+13,638,376
+33,603
+-20%
+Epunda Slab
+Typofactur
+13,614,795
+207,428
+-11%
+Noto Sans Pau Cin Hau
+Google
+13,581,420
+47,269
+23%
+Gveret Levin
+AlefAlefAlef
+13,520,476
+865,604
+63%
+Playwrite PE
+TypeTogether
+Veronika Burian
+José Scaglione
+13,496,542
+49,996
+-11%
+Bitcount Prop Double Ink
+Petr van Blokland
+13,466,647
+61,674
+5%
+Micro 5 Charted
+Sarah Cadigan-Fried
+13,459,463
+47,916
+-6%
+Noto Sans Rejang
+Google
+13,419,246
+37,874
+5%
+Sirivennela
+Appaji Ambarisha Darbha
+13,317,963
+150,784
+-1%
+Kanchenjunga
+Becca Hirsbrunner Spalinger
+13,175,194
+83,343
+-10%
+Bytesized
+Baltdev
+13,083,922
+145,948
+-20%
+Bpmf Huninn
+But Ko
+justfont
+13,072,517
+528,605
+-10%
+Datatype
+Frank Tisellano
+13,002,676
+1,370,485
+-15%
+Noto Sans Phoenician
+Google
+12,901,647
+88,247
+152%
+Yarndings 20
+Sarah Cadigan-Fried
+12,756,608
+47,797
+-6%
+Pochaevsk
+Aleksandr Andreev
+12,625,930
+95,852
+2%
+Noto Sans Modi
+Google
+12,564,976
+29,407
+-10%
+Playwrite NZ Basic
+TypeTogether
+Veronika Burian
+José Scaglione
+12,503,591
+132,125
+19%
+Playwrite GB S Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+12,484,869
+20,169
+14%
+Edu VIC WA NT Hand
+Tina Anderson
+Corey Anderson
+12,426,153
+1,153,300
+-18%
+Idiqlat
+SIL International
+12,405,146
+249,452
+-23%
+Noto Sans Ogham
+Google
+12,386,484
+36,829
+2%
+Edu QLD Hand
+Tina Anderson
+Corey Anderson
+12,314,244
+117,557
+24%
+Noto Sans Soyombo
+Google
+12,313,147
+42,723
+-11%
+Playwrite SK
+TypeTogether
+Veronika Burian
+José Scaglione
+12,245,795
+71,486
+-4%
+Jersey 10 Charted
+Sarah Cadigan-Fried
+12,191,833
+42,295
+5%
+Tirra
+SIL International
+12,174,274
+229,536
+-22%
+Noto Znamenny Musical Notation
+Google
+12,125,379
+49,844
+5%
+Noto Sans Lycian
+Google
+12,107,132
+25,657
+-3%
+Playwrite CO
+TypeTogether
+Veronika Burian
+José Scaglione
+12,041,875
+74,104
+-3%
+Noto Sans Old Sogdian
+Google
+11,828,756
+34,012
+-17%
+Playwrite ES Deco
+TypeTogether
+Veronika Burian
+José Scaglione
+11,694,521
+100,607
+-5%
+Playwrite GB J Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+11,623,523
+29,655
+5%
+Libertinus Serif Display
+Philipp H. Poll
+11,601,509
+229,589
+6%
+Yarndings 20 Charted
+Sarah Cadigan-Fried
+11,565,104
+95,568
+12%
+Playwrite DE LA
+TypeTogether
+Veronika Burian
+José Scaglione
+11,537,234
+62,095
+-6%
+Matangi
+The Graphic Ant
+11,497,455
+81,796
+45%
+Noto Sans Manichaean
+Google
+11,482,347
+27,592
+0%
+Playwrite CO Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+11,038,926
+52,338
+-17%
+Asap Sharp
+Omnibus-Type
+11,010,482
+109,415
+47%
+Lilex
+Mike Abbink
+Paul van der Laan
+Pieter van Rosmalen
+Mikhael Khrustik
+10,943,952
+269,972
+11%
+Kripa
+Kedar Gadge
+10,793,282
+1,308,115
+93%
+Jersey 25 Charted
+Sarah Cadigan-Fried
+10,723,037
+43,782
+1%
+Playwrite AR Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+10,688,905
+31,280
+6%
+BJCree
+SIL International
+10,640,713
+78,781
+-5%
+Bitcount Grid Double Ink
+Petr van Blokland
+10,479,744
+51,483
+13%
+Playwrite CU Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+10,442,383
+25,058
+0%
+Noto Serif Todhri
+Google
+10,279,536
+64,961
+8%
+Noto Sans Syriac Western
+Google
+10,228,778
+166,782
+-30%
+Playwrite CL
+TypeTogether
+Veronika Burian
+José Scaglione
+10,151,317
+63,025
+-12%
+Playwrite US Trad Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+10,035,507
+55,485
+20%
+Hibur Mono
+TypeHabesha
+Behailu Berento
+9,801,912
+419,986
+-88%
+Bitcount Single Ink
+Petr van Blokland
+9,779,980
+84,743
+12%
+Jersey 15 Charted
+Sarah Cadigan-Fried
+9,719,390
+50,452
+-2%
+Playwrite CA Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+9,599,673
+22,350
+-6%
+Yarndings 12 Charted
+Sarah Cadigan-Fried
+9,535,765
+42,912
+41%
+Playwrite ID
+TypeTogether
+Veronika Burian
+José Scaglione
+9,480,433
+111,826
+29%
+Saira Stencil
+Hector Gatti
+Omnibus-Type
+9,430,872
+106,802
+15%
+Bitcount Prop Single Ink
+Petr van Blokland
+9,427,436
+54,349
+11%
+Bitcount Prop Double
+Petr van Blokland
+9,364,958
+120,660
+-20%
+Jacquarda Bastarda 9 Charted
+Sarah Cadigan-Fried
+9,140,588
+34,090
+-10%
+Jacquard 24 Charted
+Sarah Cadigan-Fried
+9,072,019
+45,520
+-10%
+Edu NSW ACT Hand Pre
+Tina Anderson
+Corey Anderson
+9,038,546
+70,722
+-3%
+Playwrite IT Trad
+TypeTogether
+Veronika Burian
+José Scaglione
+9,028,829
+51,027
+-3%
+Valley Sans
+Niklas Ekholm
+Lari Mörö
+8,716,442
+459,408
+-2%
+Bpmf Zihi Kai Std
+But Ko
+8,432,087
+126,283
+2%
+Strichpunkt Sans
+René Bieder
+8,305,289
+97,042
+36%
+Playwrite TZ
+TypeTogether
+Veronika Burian
+José Scaglione
+8,228,951
+42,209
+-4%
+Playwrite DK Uloopet Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+8,027,801
+25,285
+13%
+Allkin
+Monotype Imaging Inc.
+7,943,787
+101,845
+1%
+Finlandica Headline
+Helsinki Type Studio
+Niklas Ekholm
+Juho Hiilivirta
+Jaakko Suomalainen
+7,842,785
+109,896
+-1%
+Playwrite FR Trad
+TypeTogether
+Veronika Burian
+José Scaglione
+7,828,595
+76,967
+14%
+Playwrite BR
+TypeTogether
+Veronika Burian
+José Scaglione
+7,432,773
+112,028
+-9%
+Playwrite DE Grund Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+7,426,123
+23,786
+-9%
+Playwrite TZ Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+7,353,358
+27,708
+6%
+Playwrite BR Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+7,350,995
+31,281
+57%
+Edu VIC WA NT Hand Pre
+Tina Anderson
+Corey Anderson
+7,344,248
+44,006
+-53%
+Bpmf Iansui
+But Ko
+7,296,951
+247,286
+-8%
+Libertinus Keyboard
+Philipp H. Poll
+7,288,470
+58,358
+-7%
+Playwrite AU SA Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+7,105,249
+36,058
+-35%
+Playwrite IN Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,974,206
+28,100
+-28%
+Playwrite DE LA Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,939,122
+19,293
+-8%
+Playwrite BE WAL Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,918,290
+35,727
+54%
+Playwrite DE SAS Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,841,792
+16,452
+-9%
+Playwrite DE VA
+TypeTogether
+Veronika Burian
+José Scaglione
+6,661,104
+38,191
+-9%
+Playwrite IE Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,660,318
+17,548
+-5%
+Bitcount Grid Single Ink
+Petr van Blokland
+6,537,803
+77,650
+36%
+Geomini
+FontBob
+6,411,970
+145,687
+-3%
+Playwrite ES Deco Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+6,060,397
+19,129
+-4%
+Alien Block
+Kensuke Uchida
+5,957,947
+122,786
+2%
+Playwrite PT Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,853,092
+28,389
+-5%
+Playwrite DE VA Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,746,196
+20,319
+23%
+Playwrite NL Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,712,214
+25,136
+66%
+Playwrite NZ Basic Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,535,444
+20,479
+-16%
+Betania Patmos
+Carolina Giovagnoli
+5,445,026
+62,041
+-23%
+Scoutie Sans
+Tyler Finck
+5,372,900
+192,387
+-44%
+Playwrite PL Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,319,042
+27,341
+-10%
+Playwrite PE Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+5,234,533
+25,720
+-8%
+Montenegrin Gothic One
+Žarko Banović
+5,146,617
+81,855
+-20%
+Yuyu Short
+Julia García López
+4,818,725
+69,832
+-16%
+Firjar
+Yazeed Omar
+4,789,988
+192,623
+7%
+Tiny5 Duo
+Stefan Schmidt
+4,730,218
+110,705
+-20%
+Redaction 50
+MCKL
+4,701,025
+61,557
+-15%
+Playwrite IS Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+4,490,913
+20,874
+33%
+Playwrite FR Trad Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+4,469,677
+577,218
+4,767%
+Redaction 35
+MCKL
+4,435,226
+45,914
+-9%
+Caacupe One
+Magdalena Alonso Rebollo
+4,347,081
+96,443
+31%
+Redaction 70
+MCKL
+4,329,291
+79,483
+2%
+Yuyu
+Julia García López
+4,285,623
+66,321
+-11%
+Agrave Pro
+Daan Jobsis
+4,257,922
+131,816
+-12%
+Playwrite HR Lijeva Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+4,059,193
+17,864
+-12%
+Redaction 10
+MCKL
+4,026,795
+35,212
+17%
+Playwrite FR Moderne Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,862,983
+21,308
+-43%
+Playwrite IT Moderna Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,858,807
+19,735
+12%
+Playwrite SK Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,846,869
+19,161
+36%
+Playwrite HU Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,789,037
+16,252
+-12%
+Playwrite US Modern Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,780,454
+18,528
+-11%
+Playwrite ES Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,774,823
+16,184
+-9%
+Playwrite ID Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,763,457
+23,402
+79%
+Playwrite IT Trad Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,759,063
+17,829
+-11%
+Playwrite ZA Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,747,882
+17,139
+-9%
+Playwrite CZ Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,744,547
+15,561
+-11%
+Playwrite AU TAS Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,742,606
+25,119
+-14%
+Playwrite BE VLG Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,740,764
+18,090
+-6%
+Playwrite AU QLD Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,733,953
+22,613
+-25%
+Playwrite AT Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,727,646
+17,756
+12%
+Playwrite CL Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,719,093
+24,548
+75%
+Playwrite AU NSW Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,713,804
+24,981
+-15%
+Playwrite RO Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,710,724
+19,686
+-11%
+Playwrite HR Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,697,661
+16,426
+10%
+Playwrite NO Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,693,990
+19,541
+-48%
+Playwrite DK Loopet Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,690,596
+20,263
+32%
+Playwrite NG Modern Guides
+TypeTogether
+Veronika Burian
+José Scaglione
+3,674,766
+16,285
+-12%
+Redaction
+MCKL
+3,421,482
+84,406
+-13%
+Redaction 100
+MCKL
+3,258,267
+62,269
+-18%
+Betania Patmos In
+Carolina Giovagnoli
+2,964,572
+42,227
+12%
+Xmind
+lan
+2,942,726
+120,708
+-4%
+Betania Patmos In GDL
+Carolina Giovagnoli
+2,791,203
+40,915
+12%
+Betania Patmos GDL
+Carolina Giovagnoli
+2,715,631
+39,960
+5%
+Ramsina
+SIL International
+2,577,302
+35,207
+-7%
+Redaction 20
+MCKL
+2,472,335
+58,117
+15%
