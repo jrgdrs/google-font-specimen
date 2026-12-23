@@ -52,6 +52,9 @@ node tools/publish.mjs --year 2026        # → publish/2026.pdf (Latin scripts 
 
 # replicate the Google Fonts metadata
 node tools/metadata.mjs                   # → metadata/
+
+# outlines as EPS (one SVG unit = one point, --scale to change, --path for inline data)
+node tools/svg-to-eps.mjs a.svg           # → a.eps
 ```
 
 Every build writes a self-contained HTML page (fonts as base64 woff2 subsets,
@@ -73,6 +76,7 @@ no external requests) and a PDF with the print CSS: 14 × 10 in per spread, or
 | `analytics/index.txt` | the source list the book order comes from |
 | `data/families/*.json` | per-family overrides (climate, description, quote, character line) |
 | `Lino.html` | the original character set sheet the right page follows |
+| `a.svg`, `a.eps` | an outline (444 × 532) as SVG and as EPS, converted by `svg-to-eps.mjs` |
 
 `out/` (the 1942 spreads, ~830 MB with their PDFs), `build/` (font cache) and
 `publish/` (year books) are generated. Rebuilding the whole book from the
